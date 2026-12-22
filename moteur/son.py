@@ -20,7 +20,7 @@ for i,(l,w) in enumerate(zip(EP["lignes"],MOTS)):
     # sous-titres : le mot tel qu'écrit, sans ponctuation finale
     lignes.append(dict(words=[[m.strip(".,:!?…"),t+x[1]-s,x[2]] for m,x in zip(att,w)]));t=fin+l["pause"]
 D=t+.2;N=int(D*SR);out=pathlib.Path(f"travail/{NOM}");out.mkdir(parents=True,exist_ok=True)
-(out/"timeline.json").write_text(json.dumps(dict(dur=D,lines=lignes,plans=plans,panneau=EP["panneau"],panneau2=EP.get("panneau2")),ensure_ascii=False),"utf8")
+(out/"timeline.json").write_text(json.dumps(dict(dur=D,lines=lignes,plans=plans,panneau=EP["panneau"],panneau2=EP.get("panneau2"),heros=EP.get("heros"),figurants=EP.get("figurants")),ensure_ascii=False),"utf8")
 v=np.zeros(N);fx=np.zeros(N);mu=np.zeros(N)
 def add(b,t,x,g=1.):
     i=max(0,int(t*SR));x=x[:max(0,N-i)];b[i:i+len(x)]+=x*g
@@ -75,7 +75,21 @@ for i,p in enumerate(plans):
         for j in range(int(d/.36)):add(fx,a+.06+j*.36,nz(slam()),.3)
     if k=="dodo":add(fx,a+max(0,d-.85),nz(snore()),.35)
     if k=="sursaut":add(fx,a+.05,beep(1200),.3)
-    if p.get("bulle"):add(fx,a+(.45 if k=="victime" else .2)*d,pop(),.22)
+    s=p.get("son")
+    if s=="toc":
+        for j in range(3):add(fx,a+.08+j*.2,nz(slam()),.55)
+    elif s=="vibre":
+        z=T(.5);add(fx,a+.05,np.sign(np.sin(2*np.pi*150*z))*(np.sin(2*np.pi*9*z)>-.3)*np.minimum(1,(.5-z)*20),.16)
+    elif s=="grince":z=T(.9);add(fx,a,nz(np.sin(2*np.pi*np.cumsum(260+130*np.sin(z*5)+40*np.sin(z*70))/SR)*(np.sin(2*np.pi*31*z)>.2)*np.sin(np.pi*z/.9)),.13)
+    elif s=="sifflet":z=T(.7);add(fx,a+.1,np.sin(2*np.pi*2350*z+6*np.sin(2*np.pi*28*z))*np.minimum(1,np.minimum(z*30,(.7-z)*12)),.28)
+    elif s=="caisse":
+        for j,f in enumerate((1568,2093)):z=T(.6);add(fx,a+.1+j*.1,np.sin(2*np.pi*f*z)*np.exp(-z*8),.25)
+    elif s=="cloche":z=T(1.6);add(fx,a+.02,(np.sin(2*np.pi*523*z)+.6*np.sin(2*np.pi*1244*z)+.3*np.sin(2*np.pi*1580*z))*np.exp(-z*3),.22)
+    elif s=="eteint":z=T(1.1);add(fx,a+.1,nz(np.sin(2*np.pi*np.cumsum(420*np.exp(-z*2.4)+40)/SR)+.7*bp(R.standard_normal(len(z)),150,900))*np.exp(-z*1.5)*np.minimum(1,z*20),.5)
+    elif s=="alarme":add(fx,a,siren(d),.09)
+    elif s=="applaudir":
+        for j in range(60):add(fx,a+R.random()*min(d,1.8),bp(R.standard_normal(1300),900,4200)*np.exp(-np.arange(1300)/230),.12)
+    if p.get("bulle") or any(isinstance(q,dict) and q.get("bulle") for q in p.get("qui",[])):add(fx,a+(.45 if k=="victime" else .2)*d,pop(),.22)
     if p.get("a"):
         seul=k in("action","victime","chefPrison");base=95 if chef else 185
         if k in("agents","ville","cellule"):
@@ -86,7 +100,8 @@ for i,p in enumerate(plans):
             x,g=voc(p["a"],d,base,.5 if plans[i]["mot"]=="fin" else .2 if seul else .13)
             if x is not None:add(fx,a+(.3*d if k=="victime" else 0),x,g)
 # musique originale : pizzicato + basse, 112 bpm
-b=60/112;pr=[(45,57,60,64),(41,57,60,65),(38,57,62,65),(40,56,59,64)]
+AMB={"nuit":(84,[(38,53,57,62),(38,53,56,62),(34,53,58,62),(33,52,57,61)]),"douce":(96,[(41,57,60,65),(36,55,60,64),(38,57,62,65),(34,58,62,65)]),"fanfare":(124,[(36,55,60,64),(41,57,60,65),(43,55,59,62),(36,55,60,64)])}
+bpm,pr=AMB.get(EP.get("ambiance"),(112,[(45,57,60,64),(41,57,60,65),(38,57,62,65),(40,56,59,64)]));b=60/bpm
 hz=lambda m:440*2**((m-69)/12)
 def pluck(m,d=.35):z=T(d);f=hz(m);return (np.sin(2*np.pi*f*z)+.4*np.sin(4*np.pi*f*z)+.15*np.sin(6*np.pi*f*z))*np.exp(-z*11)
 n=0

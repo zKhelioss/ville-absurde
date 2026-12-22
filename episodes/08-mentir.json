@@ -1,0 +1,550 @@
+{
+ "titre": "Interdit de mentir",
+ "heros": "verte",
+ "figurants": 6,
+ "ambiance": "fanfare",
+ "panneau": {
+  "mot": "MENTIR"
+ },
+ "legende": "Tu as aimé cette vidéo ? 👀 Attention à ta réponse.",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, il est interdit de mentir.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "rien"
+     },
+     "d": 7
+    },
+    {
+     "mot": 5,
+     "plan": "panneau"
+    }
+   ]
+  },
+  {
+   "texte": "Même un tout petit mensonge. Même pour être gentil.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "cravate",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "choc"
+      }
+     ],
+     "d": 6.4
+    }
+   ]
+  },
+  {
+   "texte": "À l'école, la prof demande : qui a fait ses devoirs ?",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "prof",
+       "p": [
+        0,
+        -2.4,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "d": 9,
+     "vers": [
+      0,
+      1.95,
+      -2.4
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Personne. Vraiment personne.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        -1,
+        0.6,
+        0
+       ],
+       "a": "triste"
+      },
+      {
+       "q": "enfant2",
+       "p": [
+        1,
+        0.6,
+        0
+       ],
+       "a": "triste"
+      },
+      {
+       "q": "maitresse",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "vers": [
+      0,
+      1.4,
+      0.6
+     ],
+     "d": 5.6
+    }
+   ]
+  },
+  {
+   "texte": "La prof avoue : elle non plus n'a rien corrigé.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "prof",
+       "p": [
+        0,
+        -2.4,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -2.4
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Dans la rue, une mamie te montre son nouveau pull.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        -0.8,
+        0,
+        0.5
+       ],
+       "a": "content"
+      },
+      {
+       "q": "hero",
+       "p": [
+        0.9,
+        0,
+        -0.5
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 6.4
+    }
+   ]
+  },
+  {
+   "texte": "Il est affreux. Tu dois le dire.",
+   "pause": 1.1,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sourire"
+      }
+     ],
+     "vers": [
+      0,
+      1.8,
+      0
+     ],
+     "d": 5.5
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ]
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "bulle": "IL EST AFFREUX.",
+       "a": "parler"
+      }
+     ],
+     "d": 5.6
+    }
+   ]
+  },
+  {
+   "texte": "Elle répond : je sais. C'est pour mon gendre.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0,
+      1.7,
+      0
+     ]
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rire"
+      }
+     ],
+     "vers": [
+      0,
+      1.8,
+      0
+     ],
+     "d": 5
+    }
+   ]
+  },
+  {
+   "texte": "À la mairie, le maire commence son grand discours.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.9,
+        1.6,
+        3.14
+       ]
+      },
+      {
+       "q": "maire",
+       "p": [
+        0.2,
+        -1,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "foule": {
+      "n": 3,
+      "forme": "fond",
+      "z": 0.4,
+      "a": "rien"
+     }
+    }
+   ]
+  },
+  {
+   "texte": "Mes chers amis : je n'ai aucune idée de ce que je fais.",
+   "pause": 0.8,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "d": 7
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Silence. Puis tout le monde applaudit.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "choc"
+     },
+     "d": 6
+    },
+    {
+     "mot": 1,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "foule": {
+      "n": 8,
+      "forme": "cercle",
+      "a": "applaudir"
+     },
+     "d": 8,
+     "son": "applaudir"
+    }
+   ]
+  },
+  {
+   "texte": "Il est réélu. Avec cent pour cent des voix.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "danser"
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "sauter"
+     },
+     "d": 8,
+     "son": "cloche"
+    }
+   ]
+  },
+  {
+   "texte": "Et toi, tu as aimé cette vidéo ? Attention à ta réponse.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sourire"
+      }
+     ]
+    },
+    {
+     "mot": 7,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        -0.75,
+        0,
+        0.2
+       ],
+       "a": "severe"
+      },
+      {
+       "q": "maire",
+       "p": [
+        0.75,
+        0,
+        -0.2
+       ],
+       "a": "severe"
+      }
+     ],
+     "d": 8.5
+    }
+   ]
+  }
+ ],
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

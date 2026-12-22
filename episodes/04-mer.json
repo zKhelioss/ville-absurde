@@ -1,0 +1,584 @@
+{
+ "titre": "La mer ferme à 18 h",
+ "heros": "corail",
+ "figurants": 8,
+ "ambiance": "douce",
+ "legende": "Il éteint, tu fais quoi ? 🌊 Moi je prends la clé.",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, la mer ferme à dix-huit heures.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "content"
+     },
+     "d": 9,
+     "large": true
+    },
+    {
+     "mot": 6,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "sauveteur",
+       "p": [
+        0,
+        -2,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Pas la plage. La mer.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "sauveteur",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "penche": 0.08
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "avance",
+     "qui": [],
+     "d": 8,
+     "vers": [
+      0,
+      1.4,
+      -5
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Le sauveteur siffle, et tout le monde doit sortir.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "sauveteur",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "bulle": "FUIIIT !",
+       "a": "crier"
+      }
+     ],
+     "son": "sifflet"
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "plongee",
+     "qui": [],
+     "foule": {
+      "n": 8,
+      "forme": "partout",
+      "marche": true
+     },
+     "d": 10,
+     "large": true
+    }
+   ]
+  },
+  {
+   "texte": "Dix-huit heures une. Tu as oublié ton ballon.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 6
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "avance",
+     "qui": [],
+     "ballon": [
+      0,
+      0.15,
+      -10.5
+     ],
+     "vers": [
+      0,
+      1,
+      -6
+     ],
+     "d": 9
+    }
+   ]
+  },
+  {
+   "texte": "Un tout petit ballon. À deux mètres du bord.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.6,
+        -4,
+        3.14
+       ],
+       "a": "triste"
+      }
+     ],
+     "ballon": [
+      0.4,
+      0.15,
+      -10.2
+     ],
+     "vers": [
+      0,
+      1.95,
+      -5.5
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Tu regardes à gauche. Tu regardes à droite.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "pose": {
+        "hy": -0.7,
+        "look": -1
+       },
+       "a": "rien"
+      }
+     ]
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "pose": {
+        "hy": 0.7,
+        "look": 1
+       },
+       "a": "rien"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Un orteil dans l'eau. Rien ne se passe.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "pieds",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -7.3,
+        3.14
+       ],
+       "pose": {
+        "ll": -0.6
+       }
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -7.2
+     ],
+     "d": 8
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Et là, la mer s'éteint.",
+   "pause": 1.2,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -5.5,
+        3.14
+       ],
+       "a": "choc"
+      }
+     ],
+     "mer": [
+      0,
+      1
+     ],
+     "vers": [
+      0,
+      1.6,
+      -5
+     ],
+     "d": 9,
+     "son": "eteint"
+    }
+   ]
+  },
+  {
+   "texte": "Plus une vague. Plus une goutte.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -3,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "mer": [
+      1,
+      1
+     ],
+     "vers": [
+      0,
+      1.95,
+      -3
+     ],
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "Le sauveteur soupire. Il sort une énorme clé.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "sauveteur",
+       "p": [
+        0,
+        0,
+        0.1
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "mer": [
+      1,
+      1
+     ],
+     "d": 6
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "sauveteur",
+       "p": [
+        -0.35,
+        0,
+        0.15
+       ],
+       "a": "severe"
+      }
+     ],
+     "cle": [
+      0.75,
+      2.1,
+      0.9
+     ],
+     "mer": [
+      1,
+      1
+     ],
+     "d": 7
+    }
+   ]
+  },
+  {
+   "texte": "Il grogne : tu sais combien de temps ça prend, à redémarrer ?",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "sauveteur",
+       "p": [
+        0,
+        -0.9,
+        0
+       ],
+       "a": "crier"
+      },
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0.9,
+        3.14
+       ],
+       "a": "tremble"
+      }
+     ],
+     "mer": [
+      1,
+      1
+     ],
+     "d": 6.4
+    }
+   ]
+  },
+  {
+   "texte": "Six heures. Et c'est toi qui tiens la lampe.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "sauveteur",
+       "p": [
+        -0.7,
+        -5.6,
+        3.14
+       ],
+       "a": "fatigue"
+      },
+      {
+       "q": "hero",
+       "p": [
+        0.8,
+        -5,
+        3.14
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "mer": [
+      1,
+      1
+     ],
+     "nuit": true,
+     "lampe": [
+      0.1,
+      2.75,
+      -5.3
+     ],
+     "vers": [
+      0,
+      1.5,
+      -5
+     ],
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "À minuit, la mer revient. Avec ton ballon.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -4,
+        0.2
+       ],
+       "a": "sauter"
+      },
+      {
+       "q": "sauveteur",
+       "p": [
+        1.5,
+        -4.6,
+        -0.2
+       ],
+       "a": "content"
+      }
+     ],
+     "mer": [
+      1,
+      0
+     ],
+     "nuit": true,
+     "ballon": [
+      -0.95,
+      0.36,
+      -2.9
+     ],
+     "vers": [
+      0,
+      1.6,
+      -4
+     ],
+     "d": 8.5,
+     "son": "eteint"
+    }
+   ]
+  },
+  {
+   "texte": "Et avec une amende. Pour le ballon.",
+   "pause": 0.9,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "AMENDE|Baignade interdite|Coupable : 1 ballon|35 €",
+     "lieu": "plage",
+     "nuit": true
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "nuit": true
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

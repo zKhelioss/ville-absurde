@@ -1,0 +1,529 @@
+{
+ "titre": "La ville où l'on paie en compliments",
+ "heros": "verte",
+ "figurants": 5,
+ "ambiance": "douce",
+ "legende": "Laisse un compliment en commentaire, tu seras riche. 💰",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, on paie tout en compliments.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "avance",
+     "qui": [],
+     "foule": {
+      "n": 5,
+      "forme": "file",
+      "z": -1,
+      "a": "content"
+     },
+     "d": 10
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "caissiere",
+       "p": [
+        0,
+        -1.3,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "caisse": [
+      0,
+      0
+     ],
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Une baguette coûte un compliment. Une maison, deux mille.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        0,
+        0,
+        0.2
+       ],
+       "bulle": "Belle croûte !",
+       "a": "parler"
+      }
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "haut",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "bulle": "Beaux yeux !",
+       "a": "parler"
+      }
+     ],
+     "foule": {
+      "n": 7,
+      "forme": "cercle",
+      "a": "content"
+     },
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "Toi, tu prends du pain, du lait et des pâtes.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -1,
+        2,
+        1.2
+       ],
+       "va": [
+        0.5,
+        1
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "À la caisse, tu te lances : joli tablier.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "caissiere",
+       "p": [
+        0,
+        -1.3,
+        0.3
+       ]
+      },
+      {
+       "q": "hero",
+       "p": [
+        0.2,
+        1.5,
+        2.9
+       ]
+      }
+     ],
+     "caisse": [
+      0,
+      0
+     ],
+     "d": 6.4,
+     "vers": [
+      0,
+      1.95,
+      0.2
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "bulle": "Joli tablier !",
+       "a": "parler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Elle répond : il manque deux compliments.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "caissiere",
+       "p": [
+        0,
+        -1.3,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "caisse": [
+      0,
+      0
+     ],
+     "vers": [
+      0,
+      2.1,
+      -1.3
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Tu ajoutes : belle coiffure. Et quel magnifique tapis roulant !",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        1.5,
+        3.1
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "caissiere",
+       "p": [
+        0.2,
+        -1.3,
+        0
+       ],
+       "a": "sourire"
+      }
+     ],
+     "caisse": [
+      0,
+      0
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "son": "caisse"
+    }
+   ]
+  },
+  {
+   "texte": "Derrière toi, un client n'a plus rien.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "d": 7.5
+    }
+   ]
+  },
+  {
+   "texte": "Il est si timide qu'il mange des échantillons depuis un an.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        0,
+        0,
+        0.3
+       ],
+       "a": "triste"
+      }
+     ],
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "Alors tu lui dis : j'aime bien ton courage.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0.85,
+        0,
+        -1.2
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "timide",
+       "p": [
+        -0.85,
+        0,
+        1.2
+       ],
+       "a": "tremble"
+      }
+     ],
+     "d": 6.4
+    }
+   ]
+  },
+  {
+   "texte": "Il devient rouge. Et soudain, il est riche.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "rouge1": true
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sauter"
+      }
+     ],
+     "son": "caisse",
+     "d": 7
+    }
+   ]
+  },
+  {
+   "texte": "Il complimente la caissière. Elle complimente tout le magasin.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        -0.7,
+        1.5,
+        3.1
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "caissiere",
+       "p": [
+        0.2,
+        -1.3,
+        0
+       ],
+       "a": "sourire"
+      }
+     ],
+     "caisse": [
+      0,
+      0
+     ]
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "haut",
+     "qui": [
+      {
+       "q": "caissiere",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "applaudir"
+      }
+     ],
+     "foule": {
+      "n": 7,
+      "forme": "cercle",
+      "a": "applaudir"
+     },
+     "d": 7
+    }
+   ]
+  },
+  {
+   "texte": "En dix minutes, toute la ville est millionnaire.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        1,
+        0
+       ],
+       "a": "danser"
+      }
+     ],
+     "foule": {
+      "n": 9,
+      "forme": "partout",
+      "a": "sauter"
+     },
+     "d": 9,
+     "large": true,
+     "son": "caisse"
+    }
+   ]
+  },
+  {
+   "texte": "Sauf le maire. Personne n'a rien trouvé à lui dire.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "d": 9
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "penche": 0.07
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

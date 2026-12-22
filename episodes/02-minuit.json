@@ -1,0 +1,509 @@
+{
+ "titre": "N'ouvre jamais après minuit",
+ "heros": "bleu",
+ "figurants": "livreurs",
+ "ambiance": "nuit",
+ "legende": "Tu aurais ouvert, toi ? 🚪 Dis-moi la vérité.",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, on n'ouvre jamais la porte après minuit.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        2,
+        3.14
+       ],
+       "va": [
+        0,
+        -7
+       ]
+      }
+     ],
+     "d": 9,
+     "large": true
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "avance",
+     "qui": [],
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "Tout le monde connaît la règle. Personne ne connaît la raison.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "debut": 10,
+      "a": "severe"
+     },
+     "d": 6
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "v": 0
+    }
+   ]
+  },
+  {
+   "texte": "Il est minuit cinq. On frappe chez toi.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "nuit": true,
+     "a": "fatigue"
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [],
+     "secousse": true,
+     "son": "toc",
+     "vers": [
+      0,
+      2.4,
+      -3
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Une fois. Deux fois. Trois fois.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.6,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "son": "toc",
+     "d": 5.5
+    },
+    {
+     "mot": 2,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.4,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "son": "toc",
+     "d": 6
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.5,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "son": "toc",
+     "penche": 0.12
+    }
+   ]
+  },
+  {
+   "texte": "Dehors, tu vois une silhouette. Immobile.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "livreur",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "pose": {
+        "hx": 0.35,
+        "eye": 0.1
+       }
+      }
+     ],
+     "d": 8,
+     "penche": -0.08
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "livreur",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "pose": {
+        "hx": 0.35,
+        "eye": 0.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Ton téléphone vibre. Un message : ouvre.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "telephone",
+     "texte": "Ouvre.",
+     "lieu": "entree",
+     "nuit": true,
+     "son": "vibre"
+    }
+   ]
+  },
+  {
+   "texte": "Puis un deuxième : c'est urgent.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "telephone",
+     "texte": "Ouvre.|C'est urgent.",
+     "lieu": "entree",
+     "nuit": true,
+     "son": "vibre"
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.5,
+        0
+       ],
+       "a": "tremble"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Ta main tremble. Tu ouvres.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.5,
+        0.6,
+        3.14
+       ],
+       "a": "tremble"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -1
+     ]
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        0.6,
+        3.14
+       ],
+       "a": "tremble"
+      },
+      {
+       "q": "livreur",
+       "p": [
+        -0.1,
+        -4.6,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0.35,
+      1.95,
+      -1
+     ],
+     "porte": [
+      0,
+      1
+     ],
+     "son": "grince"
+    }
+   ]
+  },
+  {
+   "texte": "C'est le livreur. Ta pizza est froide.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "livreur",
+       "p": [
+        0,
+        -3.7,
+        0
+       ],
+       "bulle": "ENFIN.",
+       "a": "fatigue"
+      }
+     ],
+     "porte": [
+      1,
+      1
+     ],
+     "vers": [
+      0,
+      1.95,
+      -3.7
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Il attend ici depuis mardi.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "livreur",
+       "p": [
+        0.2,
+        -3.8,
+        0
+       ],
+       "a": "triste"
+      },
+      {
+       "q": "hero",
+       "p": [
+        -1.1,
+        -0.9,
+        2.5
+       ],
+       "a": "choc"
+      }
+     ],
+     "porte": [
+      1,
+      1
+     ],
+     "d": 5.4,
+     "vers": [
+      0,
+      1.95,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Derrière lui, il y a tous les livreurs de la ville.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "livreur",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "foule": {
+      "n": 14,
+      "forme": "partout",
+      "a": "severe"
+     },
+     "d": 11,
+     "large": true
+    }
+   ]
+  },
+  {
+   "texte": "Voilà. Maintenant, tu connais la raison.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.5,
+        0
+       ],
+       "a": "choc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Personne ne voulait donner de pourboire.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "livreur",
+       "p": [
+        0,
+        0.6,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "severe"
+     },
+     "penche": 0.1
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.5,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "son": "toc"
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

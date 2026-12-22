@@ -1,0 +1,625 @@
+{
+ "titre": "Ici, les enfants commandent",
+ "heros": "parka",
+ "figurants": 4,
+ "ambiance": "douce",
+ "legende": "Ta première loi si tu avais encore 6 ans ? 👑",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, ce sont les enfants qui commandent.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        -0.75,
+        0,
+        0.2
+       ],
+       "a": "sauter"
+      },
+      {
+       "q": "enfant2",
+       "p": [
+        0.75,
+        0,
+        -0.2
+       ],
+       "a": "sauter"
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "rien"
+     },
+     "d": 7,
+     "large": true
+    },
+    {
+     "mot": 6,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "roi",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0,
+      1.6,
+      0
+     ],
+     "d": 5
+    }
+   ]
+  },
+  {
+   "texte": "Le maire a six ans. Sa couronne est en carton.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "roi",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sourire"
+      }
+     ],
+     "vers": [
+      0,
+      1.05,
+      0
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "roi",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "z": -1.2,
+      "a": "applaudir"
+     },
+     "d": 6.5,
+     "vers": [
+      0,
+      1.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, il neige. L'école est donc annulée. Pour toujours.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 9,
+     "large": true
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "roi",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "bulle": "PLUS D'ÉCOLE !",
+       "a": "crier"
+      },
+      {
+       "q": "enfant",
+       "p": [
+        -1.3,
+        -1,
+        0
+       ],
+       "a": "sauter"
+      },
+      {
+       "q": "enfant2",
+       "p": [
+        1.3,
+        -1,
+        0
+       ],
+       "a": "sauter"
+      }
+     ],
+     "vers": [
+      0,
+      1.7,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "À la place, ce sont les adultes qui vont en classe.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "plongee",
+     "qui": [],
+     "foule": {
+      "n": 8,
+      "forme": "rang",
+      "a": "triste"
+     },
+     "d": 9.5,
+     "vers": [
+      0,
+      1.95,
+      1
+     ],
+     "large": true
+    }
+   ]
+  },
+  {
+   "texte": "Tu es au premier rang. La maîtresse a sept ans.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -1,
+        0.6,
+        0
+       ],
+       "a": "triste"
+      },
+      {
+       "q": "cravate",
+       "p": [
+        1,
+        0.6,
+        0
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "d": 5.6,
+     "vers": [
+      0,
+      1.95,
+      0.6
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "maitresse",
+       "p": [
+        0,
+        -2.6,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0,
+      1.7,
+      -2.6
+     ],
+     "d": 5
+    }
+   ]
+  },
+  {
+   "texte": "Elle demande : pourquoi tu as l'air fatigué ?",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "maitresse",
+       "p": [
+        0,
+        -2.6,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "vers": [
+      0,
+      1.05,
+      -2.6
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Tu réponds : le travail, les factures, le loyer.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -1,
+        0.6,
+        0
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "vers": [
+      -1,
+      1.95,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Elle réfléchit. Puis elle écrit au tableau.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "maitresse",
+       "p": [
+        0,
+        -3,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "d": 6,
+     "vers": [
+      0,
+      1.6,
+      -2.6
+     ]
+    },
+    {
+     "mot": 2,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "maitresse",
+       "p": [
+        -2.2,
+        -3.9,
+        2.6
+       ],
+       "a": "saluer"
+      }
+     ],
+     "tableau": "TOUT LE MONDE|A BESOIN|D'UNE SIESTE",
+     "vers": [
+      0,
+      2.7,
+      -4
+     ],
+     "d": 8,
+     "fov": 72
+    }
+   ]
+  },
+  {
+   "texte": "Toute la classe s'endort. Même la maîtresse.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "plongee",
+     "qui": [],
+     "foule": {
+      "n": 8,
+      "forme": "rang",
+      "a": "dort"
+     },
+     "tableau": "TOUT LE MONDE|A BESOIN|D'UNE SIESTE",
+     "d": 9.5,
+     "vers": [
+      0,
+      1.95,
+      1
+     ],
+     "large": true
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "maitresse",
+       "p": [
+        0,
+        -2.6,
+        0
+       ],
+       "a": "dort"
+      }
+     ],
+     "vers": [
+      0,
+      1.05,
+      -2.6
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Le soir, le maire te convoque. Il est très sérieux.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -2,
+        0
+       ],
+       "va": [
+        0,
+        1
+       ]
+      }
+     ],
+     "nuit": true,
+     "d": 7
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.8,
+        1.5,
+        3.1
+       ],
+       "a": "rien"
+      },
+      {
+       "q": "roi",
+       "p": [
+        0.2,
+        -1,
+        0
+       ],
+       "a": "severe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Il demande : c'est vrai qu'un jour, je vais grandir ?",
+   "pause": 0.8,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "roi",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "vers": [
+      0,
+      1.05,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Tu hésites. Puis tu réponds : seulement si tu veux.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ]
+    },
+    {
+     "mot": 2,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        1,
+        2.8
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "roi",
+       "p": [
+        0,
+        -1,
+        0.3
+       ],
+       "a": "sourire"
+      }
+     ],
+     "d": 6.6,
+     "vers": [
+      0,
+      1.7,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Depuis, personne n'a plus jamais eu l'air fatigué.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sauter"
+      },
+      {
+       "q": "roi",
+       "p": [
+        -1.3,
+        0.6,
+        0.3
+       ],
+       "a": "danser"
+      },
+      {
+       "q": "maitresse",
+       "p": [
+        1.3,
+        0.6,
+        -0.3
+       ],
+       "a": "danser"
+      }
+     ],
+     "foule": {
+      "n": 7,
+      "forme": "fond",
+      "a": "sauter"
+     },
+     "d": 10,
+     "large": true
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

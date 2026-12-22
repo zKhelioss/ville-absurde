@@ -1,0 +1,497 @@
+{
+ "titre": "Un nouveau maire toutes les 10 minutes",
+ "heros": "violet",
+ "figurants": 3,
+ "ambiance": "fanfare",
+ "legende": "Tu as 10 minutes de pouvoir. 👑 Tu décides quoi ?",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, on change de maire toutes les dix minutes.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "d": 10
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "foule": {
+      "n": 4,
+      "forme": "fond",
+      "a": "applaudir"
+     },
+     "d": 6.5,
+     "son": "cloche"
+    }
+   ]
+  },
+  {
+   "texte": "À midi, une mamie rend les siestes obligatoires.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "bulle": "AU LIT !",
+       "a": "crier"
+      }
+     ]
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "dort"
+     },
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "À midi dix, un enfant interdit les légumes.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "roi",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "bulle": "BROCOLIS ? NON !",
+       "a": "crier"
+      }
+     ],
+     "d": 6,
+     "son": "cloche"
+    }
+   ]
+  },
+  {
+   "texte": "À midi vingt, un inconnu déclare la guerre à la pluie.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "paille",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "crier"
+      }
+     ],
+     "penche": 0.1,
+     "son": "cloche"
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "paille",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "bulle": "À L'ATTAQUE !",
+       "a": "crier"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "crier"
+     },
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "Puis la cloche sonne. C'est ton tour.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 6,
+     "son": "cloche"
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Dix minutes. Tout le pouvoir. Pour toi.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "d": 10
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sourire"
+      }
+     ],
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Première minute : tu fais construire une statue. De toi.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0,
+        1.18
+       ],
+       "a": "saluer"
+      }
+     ],
+     "socle": true,
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "applaudir"
+     },
+     "d": 9.5
+    }
+   ]
+  },
+  {
+   "texte": "Cinquième minute : tu renommes la ville. À ton nom.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0.8
+       ],
+       "a": "crier"
+      }
+     ],
+     "foule": {
+      "n": 4,
+      "forme": "fond",
+      "a": "choc"
+     },
+     "d": 7
+    }
+   ]
+  },
+  {
+   "texte": "Neuvième minute : tu interdis de changer de maire.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "LOI N° 1|Le maire, c'est moi.|Pour toujours.",
+     "lieu": "mairie"
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "penche": -0.1
+    }
+   ]
+  },
+  {
+   "texte": "Silence. La cloche sonne quand même.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "haut",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "foule": {
+      "n": 7,
+      "forme": "cercle",
+      "a": "severe"
+     },
+     "d": 7
+    },
+    {
+     "mot": 1,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "son": "cloche"
+    }
+   ]
+  },
+  {
+   "texte": "Le nouveau maire, c'est un pigeon.",
+   "pause": 0.9,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        1.3,
+        -0.6,
+        -0.4
+       ],
+       "a": "choc"
+      }
+     ],
+     "pigeon": [
+      0,
+      1.52,
+      -2.4
+     ],
+     "vers": [
+      0,
+      1.95,
+      -1.2
+     ],
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "Il ne décide rien. Il ne promet rien.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [],
+     "pigeon": [
+      0,
+      1.52,
+      -2.4
+     ],
+     "vers": [
+      0,
+      1.3,
+      -2.4
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "C'est le meilleur maire qu'on ait jamais eu.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "recul",
+     "qui": [],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "z": -1.2,
+      "a": "applaudir"
+     },
+     "pigeon": [
+      0,
+      1.52,
+      -2.4
+     ],
+     "d": 7,
+     "vers": [
+      0,
+      1.95,
+      -2.4
+     ]
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [],
+     "pigeon": [
+      0,
+      1.52,
+      -2.4
+     ],
+     "vers": [
+      0,
+      1.3,
+      -2.4
+     ]
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}
