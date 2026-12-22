@@ -1,0 +1,219 @@
+{
+ "titre": "Interdit de courir",
+ "panneau": {
+  "mot": "COURIR"
+ },
+ "panneau2": {
+  "mot": "ÊTRE|EN|RETARD"
+ },
+ "legende": "La course-poursuite la plus lente du monde. 🐌 Tu te serais fait attraper ?",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, il est interdit de courir.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "ville"
+    },
+    {
+     "mot": 5,
+     "plan": "panneau"
+    }
+   ]
+  },
+  {
+   "texte": "Hier, un voisin a failli rater son bus.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "victime",
+     "a": "courir",
+     "bulle": "ATTENDEZ !",
+     "tag": "HIER"
+    }
+   ]
+  },
+  {
+   "texte": "Menottes. Prison. Quinze ans.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "menottes"
+    },
+    {
+     "mot": 1,
+     "plan": "prison"
+    },
+    {
+     "mot": 2,
+     "plan": "peine",
+     "tag": "15 ANS",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, ton réveil sonne avec une heure de retard.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "reveil",
+     "tag": "CE MATIN"
+    },
+    {
+     "mot": 4,
+     "plan": "lit",
+     "a": "choc"
+    }
+   ]
+  },
+  {
+   "texte": "Dans la rue, tu marches vite. Très vite. Trop vite.",
+   "pause": 0.9,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "marche"
+    },
+    {
+     "mot": 6,
+     "plan": "marche",
+     "vite": true
+    },
+    {
+     "mot": 8,
+     "plan": "gros",
+     "a": "tremble"
+    },
+    {
+     "mot": "fin",
+     "plan": "action",
+     "a": "courir"
+    }
+   ]
+  },
+  {
+   "texte": "Tu as trois secondes avant l'alarme.",
+   "pause": 1.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "alarme"
+    },
+    {
+     "mot": "fin",
+     "plan": "compte"
+    }
+   ]
+  },
+  {
+   "texte": "La police te poursuit. En marchant.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "poursuite"
+    }
+   ]
+  },
+  {
+   "texte": "C'est la poursuite la plus lente du monde.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "poursuite",
+     "tag": "VITESSE : 2 KM/H"
+    }
+   ]
+  },
+  {
+   "texte": "Au bout de six heures, le chef n'en peut plus.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "qui": "chef",
+     "a": "fatigue",
+     "tag": "6 HEURES PLUS TARD"
+    }
+   ]
+  },
+  {
+   "texte": "Il te supplie : cours, qu'on en finisse !",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "action",
+     "qui": "chef",
+     "a": "crier",
+     "bulle": "COURS !"
+    }
+   ]
+  },
+  {
+   "texte": "Alors tu cours. Il court. Tout le monde court.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "poursuite",
+     "vite": true
+    }
+   ]
+  },
+  {
+   "texte": "Résultat : tout le monde en prison.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "cellule",
+     "a": "fatigue"
+    }
+   ]
+  },
+  {
+   "texte": "Et toi, tu as quand même raté ton bus.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "prison",
+     "qui": "hero",
+     "a": "triste"
+    }
+   ]
+  },
+  {
+   "texte": "Dommage. Ici, il est aussi interdit d'être en retard.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefPrison"
+    },
+    {
+     "mot": 1,
+     "plan": "panneau",
+     "second": true,
+     "tag": "NOUVELLE RÈGLE",
+     "rouge": true
+    },
+    {
+     "mot": "fin",
+     "plan": "prison",
+     "qui": "hero",
+     "a": "choc"
+    }
+   ]
+  }
+ ],
+ "hashtags": "#histoire #animation #3d #humour #absurde"
+}

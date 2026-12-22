@@ -1,0 +1,4 @@
+node_modules/
+travail/
+__pycache__/
+.venv/

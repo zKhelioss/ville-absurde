@@ -1,0 +1,239 @@
+{
+ "titre": "Interdit de rire",
+ "panneau": {
+  "bouche": "rire"
+ },
+ "panneau2": {
+  "mot": "CHAPEAU"
+ },
+ "legende": "Si tu ris, tu prends 20 ans. 🤡 Tu as tenu jusqu'à quelle seconde ?",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, il est interdit de rire.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "ville"
+    },
+    {
+     "mot": 5,
+     "plan": "panneau"
+    }
+   ]
+  },
+  {
+   "texte": "Hier, un voisin a repensé à une vieille blague.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "victime",
+     "a": "rire",
+     "bulle": "HAHAHA !",
+     "tag": "HIER"
+    }
+   ]
+  },
+  {
+   "texte": "Menottes. Prison. Vingt ans.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "menottes"
+    },
+    {
+     "mot": 1,
+     "plan": "prison"
+    },
+    {
+     "mot": 2,
+     "plan": "peine",
+     "tag": "20 ANS",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, tu es de très mauvaise humeur. Parfait.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "reveil",
+     "tag": "CE MATIN"
+    },
+    {
+     "mot": 2,
+     "plan": "lit",
+     "a": "severe"
+    }
+   ]
+  },
+  {
+   "texte": "Dans la rue, aucun risque.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "marche",
+     "a": "severe"
+    }
+   ]
+  },
+  {
+   "texte": "Puis tu vois le chapeau du chef.",
+   "pause": 1.1,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "a": "choc"
+    },
+    {
+     "mot": 3,
+     "plan": "gros",
+     "qui": "chef",
+     "a": "severe",
+     "tag": "LE CHAPEAU"
+    },
+    {
+     "mot": "fin",
+     "plan": "action",
+     "a": "rire",
+     "bulle": "PFFF… HAHA !"
+    }
+   ]
+  },
+  {
+   "texte": "Tu as trois secondes avant l'alarme.",
+   "pause": 1.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "alarme"
+    },
+    {
+     "mot": "fin",
+     "plan": "compte"
+    }
+   ]
+  },
+  {
+   "texte": "Trop tard. La police t'encercle.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "police"
+    }
+   ]
+  },
+  {
+   "texte": "Le chef s'approche. Il demande ce qui est drôle.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefArrive",
+     "tag": "LE CHEF"
+    },
+    {
+     "mot": 3,
+     "plan": "face"
+    }
+   ]
+  },
+  {
+   "texte": "Tu réponds : rien, chef. Très joli chapeau.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "a": "parler",
+     "bulle": "Joli chapeau."
+    }
+   ]
+  },
+  {
+   "texte": "Ses agents regardent le chapeau.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "agents",
+     "a": "tremble"
+    },
+    {
+     "mot": "fin",
+     "plan": "agents",
+     "a": "rire"
+    }
+   ]
+  },
+  {
+   "texte": "Puis toute la ville regarde le chapeau.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "ville",
+     "a": "rire"
+    }
+   ]
+  },
+  {
+   "texte": "Le chef enferme tout le monde.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "cellule",
+     "sansChef": true,
+     "a": "rire"
+    }
+   ]
+  },
+  {
+   "texte": "Le soir, seul, il passe devant un miroir.",
+   "pause": 1.1,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "qui": "chef",
+     "a": "severe",
+     "tag": "LE SOIR"
+    },
+    {
+     "mot": "fin",
+     "plan": "action",
+     "qui": "chef",
+     "a": "rire",
+     "bulle": "HAHAHA !"
+    }
+   ]
+  },
+  {
+   "texte": "Depuis, il est interdit de porter un chapeau.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefPrison",
+     "a": "triste"
+    },
+    {
+     "mot": 3,
+     "plan": "panneau",
+     "second": true,
+     "tag": "NOUVELLE RÈGLE",
+     "rouge": true
+    }
+   ]
+  }
+ ],
+ "hashtags": "#histoire #animation #3d #humour #absurde"
+}

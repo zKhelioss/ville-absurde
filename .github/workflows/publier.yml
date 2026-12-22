@@ -1,0 +1,72 @@
+name: Vidéo du jour
+on:
+  schedule:
+    - cron: '7 16 * * *' # tous les jours à 16h07 UTC : 17h07 en France l'hiver, 18h07 l'été
+  workflow_dispatch:
+    inputs:
+      episode: { description: "Épisode précis (vide = le prochain)", default: "" }
+      publier: { description: "Publier sur TikTok ? (sinon simple test)", type: boolean, default: false }
+permissions: { contents: write, issues: write }
+concurrency: { group: video, cancel-in-progress: false }
+env: { PYTHONUTF8: '1' }
+jobs:
+  preparer:
+    # le déclenchement quotidien ne démarre que si la variable PUBLICATION_ACTIVE vaut "oui"
+    if: github.event_name == 'workflow_dispatch' || vars.PUBLICATION_ACTIVE == 'oui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs: { episode: "${{ steps.c.outputs.episode }}", restants: "${{ steps.c.outputs.restants }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: pip install -r requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - id: c
+        run: python moteur/choisir.py
+        env: { EPISODE: "${{ inputs.episode }}" }
+      - run: python moteur/voix.py "$EP" && python moteur/son.py "$EP"
+        env: { EP: "${{ steps.c.outputs.episode }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: son, path: travail, retention-days: 2 }
+  rendre:
+    needs: preparer
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { matrix: { n: [0, 1, 2, 3, 4, 5] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with: { name: son, path: travail }
+      - run: node moteur/rendu.mjs video "$EP" ${{ matrix.n }} 6
+        env: { LOGICIEL: '1', EP: "${{ needs.preparer.outputs.episode }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.n }}", path: "travail/*/part-*.mp4", retention-days: 2 }
+  publier:
+    needs: [preparer, rendre]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { EP: "${{ needs.preparer.outputs.episode }}", RESTE: "${{ needs.preparer.outputs.restants }}", GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with: { path: recu }
+      - run: mkdir -p "travail/$EP" && find recu -type f \( -name 'part-*.mp4' -o -name mix.wav \) -exec cp {} "travail/$EP/" \; && python3 moteur/assembler.py "$EP" 6
+      - uses: actions/upload-artifact@v4
+        with: { name: "video-${{ needs.preparer.outputs.episode }}", path: "travail/*/${{ needs.preparer.outputs.episode }}.mp4", retention-days: 14 }
+      - name: Publier sur TikTok
+        if: github.event_name == 'schedule' || inputs.publier
+        run: python3 moteur/publier.py "$EP"
+        env: { BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}", BUFFER_CHANNEL_ID: "${{ vars.BUFFER_CHANNEL_ID }}" }
+      - name: Noter l'épisode publié
+        if: always() && (github.event_name == 'schedule' || inputs.publier)
+        run: |
+          git diff --quiet publies.json && exit 0
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publié : $EP" publies.json && git pull --rebase && git push
+      - name: Prévenir quand le stock est bas
+        if: (github.event_name == 'schedule' || inputs.publier) && needs.preparer.outputs.restants == '2'
+        run: gh issue create --title "Plus que 2 épisodes en stock" --body "Ajoute de nouveaux fichiers dans episodes/ pour que la publication continue."

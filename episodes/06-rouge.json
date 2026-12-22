@@ -1,0 +1,237 @@
+{
+ "titre": "Interdit de porter du rouge",
+ "panneau": {
+  "mot": "ROUGE",
+  "couleur": "#d8242b"
+ },
+ "panneau2": {
+  "mot": "AVOIR|HONTE"
+ },
+ "legende": "Vérifie ton pull avant de regarder. 🟥 Tu portes quoi, là, maintenant ?",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, il est interdit de porter du rouge.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "ville"
+    },
+    {
+     "mot": 5,
+     "plan": "panneau"
+    }
+   ]
+  },
+  {
+   "texte": "Hier, un voisin a mangé des frites. Avec du ketchup.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "victime",
+     "a": "choc",
+     "bulle": "OUPS.",
+     "tag": "HIER"
+    }
+   ]
+  },
+  {
+   "texte": "Menottes. Prison. Douze ans.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "menottes"
+    },
+    {
+     "mot": 1,
+     "plan": "prison"
+    },
+    {
+     "mot": 2,
+     "plan": "peine",
+     "tag": "12 ANS",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, tu t'habilles dans le noir.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "reveil",
+     "tag": "CE MATIN"
+    },
+    {
+     "mot": 2,
+     "plan": "lit"
+    }
+   ]
+  },
+  {
+   "texte": "Dans la rue, tout le monde te regarde.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "marche",
+     "a": "content"
+    },
+    {
+     "mot": 3,
+     "plan": "gros",
+     "qui": "passante",
+     "a": "choc"
+    }
+   ]
+  },
+  {
+   "texte": "Tu baisses les yeux. Ton pull est rouge.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "a": "rien"
+    },
+    {
+     "mot": 4,
+     "plan": "action",
+     "a": "choc",
+     "bulle": "OH NON."
+    }
+   ]
+  },
+  {
+   "texte": "Tu as trois secondes avant l'alarme.",
+   "pause": 1.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "alarme"
+    },
+    {
+     "mot": "fin",
+     "plan": "compte"
+    }
+   ]
+  },
+  {
+   "texte": "Trop tard. La police t'encercle.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "police"
+    }
+   ]
+  },
+  {
+   "texte": "Le chef s'approche. Il devient rouge de colère.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefArrive",
+     "tag": "LE CHEF"
+    },
+    {
+     "mot": 3,
+     "plan": "gros",
+     "qui": "chef",
+     "a": "tremble",
+     "colere": true
+    }
+   ]
+  },
+  {
+   "texte": "Ses agents se regardent. Rouge, c'est rouge.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "agents",
+     "a": "rien"
+    },
+    {
+     "mot": 4,
+     "plan": "gros",
+     "qui": "agent",
+     "a": "severe"
+    }
+   ]
+  },
+  {
+   "texte": "Menottes. Pour le chef.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "menottes",
+     "qui": "chef"
+    },
+    {
+     "mot": 1,
+     "plan": "prison",
+     "qui": "chef"
+    }
+   ]
+  },
+  {
+   "texte": "Et toi ? Tu deviens rouge de honte.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "a": "choc"
+    },
+    {
+     "mot": 2,
+     "plan": "gros",
+     "a": "triste",
+     "colere": true
+    }
+   ]
+  },
+  {
+   "texte": "Résultat : vous partagez la même cellule.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "cellule",
+     "duo": true
+    }
+   ]
+  },
+  {
+   "texte": "Et depuis, il est aussi interdit d'avoir honte.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefPrison",
+     "a": "triste"
+    },
+    {
+     "mot": 3,
+     "plan": "panneau",
+     "second": true,
+     "tag": "NOUVELLE RÈGLE",
+     "rouge": true
+    },
+    {
+     "mot": "fin",
+     "plan": "prison",
+     "qui": "hero",
+     "a": "choc"
+    }
+   ]
+  }
+ ],
+ "hashtags": "#histoire #animation #3d #humour #absurde"
+}

@@ -1,0 +1,240 @@
+{
+ "titre": "Interdit d'éternuer",
+ "panneau": {
+  "mot": "ATCHOUM"
+ },
+ "panneau2": {
+  "mot": "SE|MOUCHER"
+ },
+ "legende": "Le pollen est à la solde de la police. 🤧 Tu tiendrais combien de temps au printemps ?",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, il est interdit d'éternuer.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "ville"
+    },
+    {
+     "mot": 5,
+     "plan": "panneau"
+    }
+   ]
+  },
+  {
+   "texte": "Hier, un voisin a ouvert un pot de poivre.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "victime",
+     "a": "eternuer",
+     "bulle": "ATCHOUM !",
+     "tag": "HIER"
+    }
+   ]
+  },
+  {
+   "texte": "Menottes. Prison. Dix-huit ans.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "menottes"
+    },
+    {
+     "mot": 1,
+     "plan": "prison"
+    },
+    {
+     "mot": 2,
+     "plan": "peine",
+     "tag": "18 ANS",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, ton nez te gratte.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "reveil",
+     "tag": "CE MATIN"
+    },
+    {
+     "mot": 2,
+     "plan": "lit",
+     "a": "triste",
+     "bulle": "Snif."
+    }
+   ]
+  },
+  {
+   "texte": "Dans la rue, tu retiens. Tu retiens. Tu retiens.",
+   "pause": 1.1,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "marche",
+     "a": "triste"
+    },
+    {
+     "mot": 5,
+     "plan": "gros",
+     "a": "tremble"
+    },
+    {
+     "mot": "fin",
+     "plan": "action",
+     "a": "eternuer",
+     "bulle": "ATCHOUM !"
+    }
+   ]
+  },
+  {
+   "texte": "Tu as trois secondes avant l'alarme.",
+   "pause": 1.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "alarme"
+    },
+    {
+     "mot": "fin",
+     "plan": "compte"
+    }
+   ]
+  },
+  {
+   "texte": "Trop tard. La police t'encercle.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "police"
+    }
+   ]
+  },
+  {
+   "texte": "Le chef s'approche. Un agent murmure : à tes souhaits.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefArrive",
+     "tag": "LE CHEF"
+    },
+    {
+     "mot": 3,
+     "plan": "gros",
+     "qui": "agent",
+     "a": "parler",
+     "bulle": "À tes souhaits."
+    }
+   ]
+  },
+  {
+   "texte": "Le chef se retourne. Ça aussi, c'est interdit.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "qui": "chef",
+     "a": "severe"
+    },
+    {
+     "mot": 4,
+     "plan": "gros",
+     "qui": "agent",
+     "a": "choc"
+    }
+   ]
+  },
+  {
+   "texte": "L'agent panique. Son nez le gratte.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "qui": "agent",
+     "a": "tremble"
+    },
+    {
+     "mot": "fin",
+     "plan": "action",
+     "qui": "agent",
+     "a": "eternuer",
+     "bulle": "ATCHOUM !"
+    }
+   ]
+  },
+  {
+   "texte": "Puis les autres. Puis toute la ville.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "agents",
+     "a": "eternuer"
+    },
+    {
+     "mot": 3,
+     "plan": "ville",
+     "a": "eternuer"
+    }
+   ]
+  },
+  {
+   "texte": "Le chef ferme la prison à clé. De l'intérieur.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "cellule"
+    }
+   ]
+  },
+  {
+   "texte": "Et il a le rhume des foins.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefPrison",
+     "a": "tremble"
+    },
+    {
+     "mot": "fin",
+     "plan": "chefPrison",
+     "a": "eternuer",
+     "bulle": "ATCHOUM !"
+    }
+   ]
+  },
+  {
+   "texte": "Depuis, il est aussi interdit de se moucher.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "panneau",
+     "second": true,
+     "tag": "NOUVELLE RÈGLE",
+     "rouge": true
+    },
+    {
+     "mot": "fin",
+     "plan": "prison",
+     "qui": "hero",
+     "a": "triste"
+    }
+   ]
+  }
+ ],
+ "hashtags": "#histoire #animation #3d #humour #absurde"
+}

@@ -1,0 +1,234 @@
+{
+ "titre": "Interdit de sourire",
+ "panneau": {
+  "yeux": "ouverts",
+  "bouche": "sourire"
+ },
+ "panneau2": {
+  "mot": "AVOIR|UNE|CRAMPE"
+ },
+ "legende": "Ce n'est pas un sourire, c'est une crampe. 🙂 Quelle excuse tu donnerais au chef ?",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, il est interdit de sourire.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "ville"
+    },
+    {
+     "mot": 5,
+     "plan": "panneau"
+    }
+   ]
+  },
+  {
+   "texte": "Hier, un voisin a pris une photo d'identité. Trop réussie.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "victime",
+     "a": "sourire",
+     "bulle": "Cheese !",
+     "tag": "HIER"
+    }
+   ]
+  },
+  {
+   "texte": "Menottes. Prison. Huit ans.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "menottes"
+    },
+    {
+     "mot": 1,
+     "plan": "prison"
+    },
+    {
+     "mot": 2,
+     "plan": "peine",
+     "tag": "8 ANS",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, c'est ton anniversaire. Aïe.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "reveil",
+     "tag": "CE MATIN"
+    },
+    {
+     "mot": 2,
+     "plan": "lit",
+     "a": "content"
+    }
+   ]
+  },
+  {
+   "texte": "Dans la rue, tu penses à des choses tristes.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "marche",
+     "a": "triste"
+    }
+   ]
+  },
+  {
+   "texte": "Puis une inconnue te dit : joyeux anniversaire !",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "qui": "passante",
+     "a": "parler",
+     "bulle": "Joyeux anniv' !"
+    },
+    {
+     "mot": "fin",
+     "plan": "action",
+     "a": "sourire"
+    }
+   ]
+  },
+  {
+   "texte": "Tu as trois secondes avant l'alarme.",
+   "pause": 1.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "alarme"
+    },
+    {
+     "mot": "fin",
+     "plan": "compte"
+    }
+   ]
+  },
+  {
+   "texte": "Trop tard. La police t'encercle.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "police"
+    }
+   ]
+  },
+  {
+   "texte": "Le chef s'approche. Il exige une explication.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefArrive",
+     "tag": "LE CHEF"
+    },
+    {
+     "mot": 3,
+     "plan": "face"
+    }
+   ]
+  },
+  {
+   "texte": "Tu réponds : ce n'est pas un sourire. C'est une crampe.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "a": "sourire",
+     "bulle": "Une crampe."
+    }
+   ]
+  },
+  {
+   "texte": "Le chef réfléchit. Il a la même, depuis trente ans.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "qui": "chef",
+     "a": "severe"
+    },
+    {
+     "mot": 3,
+     "plan": "gros",
+     "qui": "chef",
+     "a": "tremble"
+    },
+    {
+     "mot": "fin",
+     "plan": "action",
+     "qui": "chef",
+     "a": "sourire"
+    }
+   ]
+  },
+  {
+   "texte": "D'un coup, ses agents ont une crampe. Puis toute la ville.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "agents",
+     "a": "sourire"
+    },
+    {
+     "mot": 8,
+     "plan": "ville",
+     "a": "sourire"
+    }
+   ]
+  },
+  {
+   "texte": "Le maire est furieux.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "cellule",
+     "a": "sourire",
+     "tag": "TOUS EN PRISON",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "texte": "Depuis, il est interdit d'avoir une crampe.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefPrison",
+     "a": "severe"
+    },
+    {
+     "mot": 3,
+     "plan": "panneau",
+     "second": true,
+     "tag": "NOUVELLE RÈGLE",
+     "rouge": true
+    },
+    {
+     "mot": "fin",
+     "plan": "prison",
+     "qui": "hero",
+     "a": "choc"
+    }
+   ]
+  }
+ ],
+ "hashtags": "#histoire #animation #3d #humour #absurde"
+}

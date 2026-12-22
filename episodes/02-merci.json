@@ -1,0 +1,247 @@
+{
+ "titre": "Interdit de dire merci",
+ "panneau": {
+  "mot": "MERCI"
+ },
+ "panneau2": {
+  "mot": "DE|RIEN"
+ },
+ "legende": "Ne me dis surtout pas merci pour cette vidéo. 🤐 Tu tiendrais combien de temps ?",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, il est interdit de dire merci.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "ville"
+    },
+    {
+     "mot": 5,
+     "plan": "panneau"
+    }
+   ]
+  },
+  {
+   "texte": "Hier, un voisin a remercié le boulanger.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "victime",
+     "a": "saluer",
+     "bulle": "MERCI !",
+     "tag": "HIER"
+    }
+   ]
+  },
+  {
+   "texte": "Menottes. Prison. Dix ans.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "menottes"
+    },
+    {
+     "mot": 1,
+     "plan": "prison"
+    },
+    {
+     "mot": 2,
+     "plan": "peine",
+     "tag": "10 ANS",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, tu pars acheter du pain.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "reveil",
+     "tag": "CE MATIN"
+    },
+    {
+     "mot": 2,
+     "plan": "marche",
+     "a": "content"
+    }
+   ]
+  },
+  {
+   "texte": "On te tend ta baguette. Tu serres les dents.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "qui": "passante",
+     "a": "content",
+     "bulle": "Et voilà !"
+    },
+    {
+     "mot": 5,
+     "plan": "gros",
+     "a": "tremble"
+    }
+   ]
+  },
+  {
+   "texte": "Et ça sort tout seul.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "a": "tremble"
+    },
+    {
+     "mot": "fin",
+     "plan": "action",
+     "a": "parler",
+     "bulle": "MERCI !"
+    }
+   ]
+  },
+  {
+   "texte": "Tu as trois secondes avant l'alarme.",
+   "pause": 1.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "alarme"
+    },
+    {
+     "mot": "fin",
+     "plan": "compte"
+    }
+   ]
+  },
+  {
+   "texte": "Trop tard. La police t'encercle.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "police"
+    }
+   ]
+  },
+  {
+   "texte": "Le chef s'approche. Il te tend les menottes.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefArrive",
+     "tag": "LE CHEF"
+    },
+    {
+     "mot": 3,
+     "plan": "face"
+    }
+   ]
+  },
+  {
+   "texte": "Et toi, par réflexe, tu dis : merci.",
+   "pause": 0.9,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "a": "choc"
+    },
+    {
+     "mot": "fin",
+     "plan": "action",
+     "a": "parler",
+     "bulle": "merci…"
+    }
+   ]
+  },
+  {
+   "texte": "Deux fois. Donc deux peines.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "qui": "chef",
+     "a": "severe",
+     "tag": "x 2",
+     "rouge": true
+    }
+   ]
+  },
+  {
+   "texte": "Devant la cellule, tu lui tiens la porte.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "face",
+     "hero": "content",
+     "chef": "severe"
+    }
+   ]
+  },
+  {
+   "texte": "Et là, le chef répond : merci.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "gros",
+     "qui": "chef",
+     "a": "tremble"
+    },
+    {
+     "mot": "fin",
+     "plan": "action",
+     "qui": "chef",
+     "a": "parler",
+     "bulle": "MERCI !"
+    }
+   ]
+  },
+  {
+   "texte": "Résultat : vous partagez la même cellule.",
+   "pause": 0.25,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "cellule",
+     "duo": true
+    }
+   ]
+  },
+  {
+   "texte": "Au moins, il est poli. Mais ici, il est aussi interdit de dire : de rien.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "chefPrison",
+     "a": "content"
+    },
+    {
+     "mot": 5,
+     "plan": "panneau",
+     "second": true,
+     "tag": "NOUVELLE RÈGLE",
+     "rouge": true
+    },
+    {
+     "mot": "fin",
+     "plan": "prison",
+     "qui": "hero",
+     "a": "choc"
+    }
+   ]
+  }
+ ],
+ "hashtags": "#histoire #animation #3d #humour #absurde"
+}
