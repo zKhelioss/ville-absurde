@@ -1,0 +1,56 @@
+name: Nouveaux épisodes
+# Une branche claude/... propose des histoires. Seuls les nouveaux fichiers episodes/NN-nom.json sont repris, et uniquement avec les outils de main.
+on: { push: { branches: ['claude/**'] } }
+permissions: { contents: write, issues: write }
+concurrency: { group: nouveaux-episodes, cancel-in-progress: false }
+env: { PYTHONUTF8: '1' }
+jobs:
+  ajouter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env: { BRANCHE: "${{ github.ref_name }}", COMMIT: "${{ github.sha }}", GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - name: Reprendre les nouvelles histoires
+        id: r
+        run: |
+          noms=""
+          while IFS=$'\t' read -r etat f; do
+            [ -z "$f" ] && continue
+            if [ "$etat" != A ] || ! [[ "$f" =~ ^episodes/[0-9]{2,3}-[a-z0-9-]{2,40}\.json$ ]]; then echo "::error::Changement non autorisé : $etat $f"; exit 1; fi
+            [ -e "$f" ] && continue
+            git show "$COMMIT:$f" > "$f"; noms="$noms $(basename "$f" .json)"
+          done < <(git -c core.quotepath=off diff --no-renames --name-status "origin/main...$COMMIT")
+          echo "noms=$noms" | tee -a "$GITHUB_OUTPUT"
+      - name: Contrôler, créer les voix et tester les images
+        if: steps.r.outputs.noms != ''
+        env: { NOMS: "${{ steps.r.outputs.noms }}", LOGICIEL: '1' }
+        run: |
+          python moteur/valider.py $NOMS
+          pip install -q -r requirements.txt; npm ci --silent
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          mkdir -p planches
+          for e in $NOMS; do
+            python moteur/voix.py "$e"; python moteur/son.py "$e" | tee duree.txt
+            python -c "import re;d=float(re.search(r' ([\d.]+) s,',open('duree.txt',encoding='utf8').read())[1]);assert 32<=d<=60,f'durée {d} s, attendu 32 à 60'"
+            node moteur/rendu.mjs images "$e"
+            ffmpeg -y -v error -start_number 0 -i "travail/$e/images/%02d.jpg" -vf "scale=225:-1,tile=10x3" -frames:v 1 "planches/$e.jpg"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.r.outputs.noms != ''
+        with: { name: planches, path: planches, retention-days: 14, if-no-files-found: ignore }
+      - name: Ajouter aux épisodes à publier
+        if: steps.r.outputs.noms != ''
+        env: { NOMS: "${{ steps.r.outputs.noms }}" }
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for e in $NOMS; do git add "episodes/$e.json" "voix/$e"; done
+          git commit -m "Nouveaux épisodes :$NOMS" && git pull --rebase origin main && git push origin HEAD:main
+      - name: Prévenir en cas de problème
+        if: failure()
+        run: gh issue create --title "Nouvelles histoires refusées" --body "Le contrôle de la branche $BRANCHE a échoué, rien n'a été ajouté. Détail, $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

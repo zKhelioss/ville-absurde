@@ -11,4 +11,5 @@ Chaque jour, GitHub prend le prochain fichier de `episodes/`, fabrique la vidéo
 6. **Activer le quotidien** : même page que les secrets, onglet *Variables*, crée `PUBLICATION_ACTIVE` = `oui`. Mets `non` pour tout arrêter.
 
 L'heure se règle dans `.github/workflows/publier.yml` (`cron`, en heure UTC). `publies.json` garde la liste des vidéos déjà envoyées.
+Chaque dimanche, une tâche Claude en ligne écrit 7 nouvelles histoires sur une branche `claude/...`. Le contrôle « Nouveaux épisodes » les vérifie, crée les voix et les ajoute. En cas de souci, une « issue » te prévient. Pour gérer cette tâche : claude.ai/code/routines.
 Quand il ne reste que 2 épisodes, une « issue » GitHub te prévient.
