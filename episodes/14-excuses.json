@@ -1,0 +1,596 @@
+{
+ "titre": "Chaque excuse ne sert qu'une fois",
+ "heros": "bleu",
+ "figurants": 8,
+ "ambiance": "fanfare",
+ "legende": "Écris une excuse jamais utilisée. ⏰ Je vérifie dans le registre.",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, chaque excuse ne peut servir qu'une seule fois.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "d": 9
+    },
+    {
+     "mot": 5,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "EXCUSE|Déjà utilisée|Interdite à vie",
+     "lieu": "mairie",
+     "son": "toc"
+    }
+   ]
+  },
+  {
+   "texte": "Le réveil cassé ? Pris. Le bus en panne ? Pris.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "travelling",
+     "qui": [],
+     "tableau": "DÉJÀ PRIS|Le réveil|Le bus",
+     "vers": [
+      0,
+      2.9,
+      -4
+     ],
+     "d": 8,
+     "fov": 62
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "prof",
+       "p": [
+        0,
+        -2.4,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -2.4
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Les anciens ont tout utilisé. Il ne reste presque rien.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 5.5,
+     "vers": [
+      0,
+      1.7,
+      0
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "triste"
+     },
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, tu arrives en cours avec une heure de retard.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -4,
+        0
+       ],
+       "a": "courir",
+       "va": [
+        0,
+        0
+       ],
+       "vite": true
+      }
+     ],
+     "d": 7
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "prof",
+       "p": [
+        0,
+        -2.4,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "foule": {
+      "n": 8,
+      "forme": "rang",
+      "a": "choc"
+     },
+     "d": 9.5,
+     "vers": [
+      0,
+      1.95,
+      0
+     ],
+     "large": true
+    }
+   ]
+  },
+  {
+   "texte": "La prof croise les bras et attend.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "prof",
+       "p": [
+        0,
+        -2.4,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -2.4
+     ],
+     "penche": 0.08
+    }
+   ]
+  },
+  {
+   "texte": "Tu tentes : mon poisson rouge avait de la fièvre.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "d": 6,
+     "vers": [
+      0,
+      1.95,
+      -1
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Pris, répond toute la classe.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "face",
+     "qui": [],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "crier"
+     },
+     "d": 7,
+     "vers": [
+      0,
+      1.95,
+      -2.5
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Un dragon a mangé ton vélo ? C'est pris depuis mardi.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        1.5,
+        3.1
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "prof",
+       "p": [
+        0.2,
+        -1.4,
+        0
+       ],
+       "a": "fatigue"
+      }
+     ]
+    },
+    {
+     "mot": 6,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "prof",
+       "p": [
+        0,
+        -2.4,
+        0
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -2.4
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "On t'a élu roi dans la nuit ? Pris, murmure un petit roi.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "sourire"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -1
+     ]
+    },
+    {
+     "mot": 7,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "roi",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "severe",
+       "bulle": "Pris."
+      }
+     ],
+     "vers": [
+      0,
+      1.05,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Alors tu avoues : je n'ai aucune excuse.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "d": 8,
+     "vers": [
+      0,
+      1.95,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Silence. La prof n'avait jamais entendu ça.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "plongee",
+     "qui": [],
+     "foule": {
+      "n": 8,
+      "forme": "rang",
+      "a": "choc"
+     },
+     "d": 9.5,
+     "vers": [
+      0,
+      1.95,
+      1
+     ],
+     "large": true
+    },
+    {
+     "mot": 1,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "prof",
+       "p": [
+        0,
+        -2.4,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -2.4
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Elle pleure de joie. Toute la classe se lève et applaudit.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "prof",
+       "p": [
+        0,
+        -2.4,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -2.4
+     ],
+     "penche": -0.07
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "applaudir",
+      "z": 0.6
+     },
+     "d": 6.5,
+     "vers": [
+      0,
+      1.95,
+      -1
+     ],
+     "son": "applaudir"
+    }
+   ]
+  },
+  {
+   "texte": "Mauvaise nouvelle : cette excuse-là est prise, maintenant.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "EXCUSE|Aucune excuse|DÉJÀ PRISE",
+     "lieu": "classe",
+     "son": "toc"
+    }
+   ]
+  },
+  {
+   "texte": "Demain, tu vas devoir arriver à l'heure.",
+   "pause": 1.1,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "d": 5.5,
+     "vers": [
+      0,
+      1.95,
+      -1
+     ]
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -1
+     ],
+     "penche": 0.06
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

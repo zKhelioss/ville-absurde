@@ -1,0 +1,601 @@
+{
+ "titre": "Cinquante mots par jour",
+ "heros": "violet",
+ "figurants": 4,
+ "ambiance": "douce",
+ "legende": "Ton tout dernier mot de la journée, c'est quoi ? 🤐",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, tu as droit à cinquante mots par jour. Pas un de plus.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "metro",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "foule": {
+      "n": 8,
+      "forme": "bancs",
+      "a": "rien"
+     },
+     "d": 8,
+     "fov": 60
+    },
+    {
+     "mot": 6,
+     "plan": "scene",
+     "lieu": "metro",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Alors les gens parlent peu. Ils choisissent bien.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "rien"
+     },
+     "d": 6
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "sourire"
+      },
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "sourire"
+      }
+     ],
+     "d": 6.4
+    }
+   ]
+  },
+  {
+   "texte": "La caissière te dit bonjour avec les sourcils.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "caissiere",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "pose": {
+        "bh": 1.4,
+        "mood": 1
+       }
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Les bavards, eux, n'ont plus rien dès le petit-déjeuner.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "chambre",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "paille",
+       "p": [
+        0,
+        0.8,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Toi, aujourd'hui, tu économises. Ce soir, tu as un rendez-vous.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Ta déclaration fait trente mots. Tu la connais par cœur.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "MA DÉCLARATION|30 mots|Par cœur",
+     "lieu": "ville"
+    }
+   ]
+  },
+  {
+   "texte": "On te demande l'heure. Tu montres le ciel.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        1.5,
+        3.1
+       ]
+      },
+      {
+       "q": "cravate",
+       "p": [
+        0.2,
+        -1,
+        0
+       ],
+       "a": "parler",
+       "bulle": "L'heure ?"
+      }
+     ]
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "pose": {
+        "ar": -2.9,
+        "hx": -0.4
+       }
+      }
+     ],
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "Le soir arrive. Il te reste exactement trente mots. Parfait.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -3,
+        0
+       ],
+       "va": [
+        0,
+        -1
+       ]
+      }
+     ],
+     "nuit": true,
+     "d": 8
+    },
+    {
+     "mot": 4,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "COMPTEUR|30 mots|restants",
+     "lieu": "plage",
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Ton téléphone sonne. C'est ta mamie.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ],
+     "nuit": true,
+     "son": "vibre"
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content",
+       "bulle": "Coucou !"
+      }
+     ],
+     "vers": [
+      0,
+      1.7,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Elle a gardé tous ses mots pour toi.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Tu réponds. Un mot, puis un autre. Vingt-neuf en tout.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0.6
+       ],
+       "a": "parler"
+      }
+     ],
+     "nuit": true,
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Il t'en reste un. Ton rendez-vous arrive et te sourit.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ],
+     "nuit": true
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "inconnue",
+       "p": [
+        0,
+        -3,
+        0
+       ],
+       "va": [
+        0,
+        0
+       ]
+      }
+     ],
+     "nuit": true,
+     "d": 6
+    },
+    {
+     "mot": 8,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "inconnue",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sourire"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ],
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Tu paniques. Tu dis : saucisson.",
+   "pause": 0.9,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "nuit": true,
+     "d": 5.5
+    },
+    {
+     "mot": 2,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler",
+       "bulle": "Saucisson."
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ],
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Long silence. Puis la réponse : avec des cornichons ?",
+   "pause": 1.2,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.75,
+        0,
+        0.6
+       ],
+       "a": "choc"
+      },
+      {
+       "q": "inconnue",
+       "p": [
+        0.75,
+        0,
+        -0.6
+       ],
+       "a": "rien"
+      }
+     ],
+     "nuit": true,
+     "d": 7
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "inconnue",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sourire"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ],
+     "nuit": true,
+     "penche": 0.07
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.75,
+        0,
+        0.3
+       ],
+       "a": "sauter"
+      },
+      {
+       "q": "inconnue",
+       "p": [
+        0.75,
+        0,
+        -0.3
+       ],
+       "a": "content"
+      }
+     ],
+     "nuit": true,
+     "d": 9
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

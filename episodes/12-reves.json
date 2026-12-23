@@ -1,0 +1,614 @@
+{
+ "titre": "Ici, on déclare ses rêves",
+ "heros": "parka",
+ "figurants": 3,
+ "ambiance": "fanfare",
+ "legende": "Tu as rêvé de quoi cette nuit ? 💭 Attention, c'est noté.",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, on déclare ses rêves à la mairie.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "file",
+      "a": "rien",
+      "z": 1
+     },
+     "d": 10
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "C'est obligatoire. Il y a un formulaire et un gros tampon.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "RÊVE N° 804|À déclarer|avant 9 h",
+     "lieu": "mairie",
+     "son": "toc"
+    }
+   ]
+  },
+  {
+   "texte": "Une mamie a rêvé qu'elle volait comme un oiseau. Accordé.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0,
+        1.3
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 7,
+     "vers": [
+      0,
+      2.9,
+      0
+     ]
+    },
+    {
+     "mot": 9,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sourire"
+      }
+     ],
+     "vers": [
+      0,
+      1.7,
+      0
+     ],
+     "son": "toc"
+    }
+   ]
+  },
+  {
+   "texte": "Un enfant a rêvé d'une école sans devoirs. Refusé : trop irréaliste.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "sauter"
+      }
+     ],
+     "d": 6,
+     "vers": [
+      0,
+      1.4,
+      -1
+     ]
+    },
+    {
+     "mot": 8,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "vers": [
+      0,
+      1.05,
+      0
+     ],
+     "son": "toc"
+    }
+   ]
+  },
+  {
+   "texte": "Toi, cette nuit, tu as rêvé du maire. Pas de chance.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "dort",
+     "nuit": true
+    },
+    {
+     "mot": 3,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "choc"
+    }
+   ]
+  },
+  {
+   "texte": "Il dansait sur son bureau. Très mal.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        -2.6,
+        0,
+        1.52
+       ],
+       "a": "danser"
+      }
+     ],
+     "nuit": true,
+     "d": 8,
+     "vers": [
+      0,
+      2.9,
+      -2.6
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        -2.6,
+        0,
+        1.52
+       ],
+       "a": "danser"
+      }
+     ],
+     "nuit": true,
+     "d": 6.5,
+     "vers": [
+      0,
+      3.0,
+      -2.6
+     ],
+     "penche": 0.1
+    }
+   ]
+  },
+  {
+   "texte": "Impossible de déclarer ça. Alors tu inventes.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Au guichet, tu annonces : j'ai rêvé d'une chaise.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        1.5,
+        3.1
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "maire",
+       "p": [
+        0.2,
+        -1,
+        0
+       ],
+       "a": "rien"
+      }
+     ]
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler",
+       "bulle": "Une chaise."
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Le maire note. Puis il te regarde longtemps.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "d": 6.5
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ],
+     "penche": -0.08
+    }
+   ]
+  },
+  {
+   "texte": "Il dit : curieux. Moi, j'ai rêvé que je dansais.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Et quelqu'un avec ton bonnet m'applaudissait.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "d": 6
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Silence. Le maire vérifie que personne ne regarde.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "pose": {
+        "hy": -0.8,
+        "look": -1
+       }
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "pose": {
+        "hy": 0.8,
+        "look": 1
+       }
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Puis il grimpe sur son bureau et murmure :",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        -2.6,
+        0,
+        1.52
+       ],
+       "a": "content"
+      },
+      {
+       "q": "hero",
+       "p": [
+        1.1,
+        -0.4,
+        3.14
+       ],
+       "a": "choc"
+      }
+     ],
+     "d": 8,
+     "vers": [
+      0,
+      2.8,
+      -2.6
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Cette fois, applaudis plus fort.",
+   "pause": 1.2,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        -2.6,
+        0,
+        1.52
+       ],
+       "a": "danser",
+       "bulle": "Plus fort !"
+      }
+     ],
+     "d": 7,
+     "vers": [
+      0,
+      3.4,
+      -2.6
+     ],
+     "son": "applaudir"
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0.75,
+        -0.6,
+        -0.4
+       ],
+       "a": "applaudir"
+      },
+      {
+       "q": "maire",
+       "p": [
+        -0.5,
+        -2.6,
+        0,
+        1.52
+       ],
+       "a": "danser"
+      }
+     ],
+     "d": 8,
+     "vers": [
+      0,
+      2.5,
+      -1.5
+     ]
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

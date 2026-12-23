@@ -1,0 +1,590 @@
+{
+ "titre": "Il neige en plein mois de juillet",
+ "heros": "rouge",
+ "figurants": 7,
+ "ambiance": "douce",
+ "legende": "Si ton humeur faisait la météo, il ferait quoi chez toi ? ❄️",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, la météo dépend de l'humeur d'un seul voisin.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "foule": {
+      "n": 8,
+      "forme": "partout",
+      "a": "rien"
+     },
+     "d": 9,
+     "large": true
+    },
+    {
+     "mot": 9,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, nous sommes en plein mois de juillet. Et il neige.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "JUILLET|Plein été|Prévoir un short",
+     "lieu": "ville"
+    },
+    {
+     "mot": 9,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "d": 9,
+     "large": true
+    }
+   ]
+  },
+  {
+   "texte": "La ville panique : ce pauvre voisin doit être très triste.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "choc"
+     },
+     "d": 7
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Alors on lui chante des chansons. Il neige encore plus fort.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        -0.7,
+        1.5,
+        3.1
+       ],
+       "a": "chanter"
+      },
+      {
+       "q": "bonnet",
+       "p": [
+        0.2,
+        -1,
+        0
+       ],
+       "a": "sourire"
+      }
+     ]
+    },
+    {
+     "mot": 6,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "haut",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "foule": {
+      "n": 7,
+      "forme": "cercle",
+      "a": "chanter"
+     },
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "On danse sous ses fenêtres toute la matinée. Tempête.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "danser"
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "danser"
+     },
+     "d": 8
+    },
+    {
+     "mot": 8,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "d": 7,
+     "secousse": true,
+     "penche": 0.08
+    }
+   ]
+  },
+  {
+   "texte": "Une mamie lui raconte sa meilleure blague. Blizzard.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "rire"
+      }
+     ],
+     "d": 6.4
+    },
+    {
+     "mot": 7,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "vers": [
+      0,
+      1.7,
+      0
+     ],
+     "secousse": true
+    }
+   ]
+  },
+  {
+   "texte": "Alors on t'envoie, toi. Il paraît que tu écoutes bien.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "applaudir"
+     },
+     "d": 6.5
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -3,
+        3.14
+       ],
+       "va": [
+        0,
+        -5
+       ]
+      }
+     ],
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "Tu demandes tout doucement : quelque chose ne va pas ?",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        1.5,
+        3.1
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "bonnet",
+       "p": [
+        0.2,
+        -1,
+        0
+       ],
+       "a": "rien"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Il répond : rien du tout. J'adore la neige.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "danser"
+      }
+     ],
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "En réalité, il n'a jamais été aussi heureux de toute sa vie.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sauter"
+      }
+     ],
+     "d": 7
+    }
+   ]
+  },
+  {
+   "texte": "Il te reste une seule solution. Tu lui parles de ses impôts.",
+   "pause": 0.8,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 6.4
+    },
+    {
+     "mot": "fin",
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "IMPÔTS|À payer|avant vendredi",
+     "lieu": "neige"
+    }
+   ]
+  },
+  {
+   "texte": "Et là, immédiatement : grand soleil.",
+   "pause": 1.2,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "d": 6
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -2,
+        0
+       ],
+       "a": "sauter"
+      },
+      {
+       "q": "maire",
+       "p": [
+        1.2,
+        -3,
+        -0.2
+       ],
+       "a": "danser"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "content"
+     },
+     "d": 10,
+     "large": true
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ],
+     "penche": -0.06
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}
