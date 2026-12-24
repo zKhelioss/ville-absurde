@@ -1,0 +1,632 @@
+{
+ "titre": "La file qui ne mène nulle part",
+ "heros": "jaune",
+ "figurants": 9,
+ "ambiance": "douce",
+ "legende": "Tu te serais mis dans la file ? 🕊️ Sois honnête.",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, dès que quelqu'un s'arrête, on fait la queue.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        -0.3,
+        2,
+        3.14
+       ],
+       "a": "rien"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "file",
+      "a": "rien",
+      "z": 2.2
+     },
+     "d": 8
+    },
+    {
+     "mot": 7,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "haut",
+     "qui": [],
+     "foule": {
+      "n": 8,
+      "forme": "file",
+      "a": "rien",
+      "z": 4
+     },
+     "d": 9,
+     "vers": [
+      0,
+      1.95,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Personne ne demande pourquoi. Ce serait malpoli.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, tu vois une file immense. Tu te places au bout.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        1.5,
+        3.14
+       ],
+       "a": "choc"
+      }
+     ],
+     "foule": {
+      "n": 8,
+      "forme": "file",
+      "a": "rien"
+     },
+     "d": 9
+    },
+    {
+     "mot": 6,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0.5,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "file",
+      "a": "rien"
+     },
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Devant toi, un monsieur espère obtenir des places de concert.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "chanter"
+      },
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "rien"
+      }
+     ],
+     "d": 6.4
+    }
+   ]
+  },
+  {
+   "texte": "Un enfant est sûr qu'on distribue des poneys gratuits.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "vers": [
+      0,
+      1.05,
+      0
+     ]
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sauter"
+      }
+     ],
+     "d": 5,
+     "vers": [
+      0,
+      1.4,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "La file traverse le marché, le métro, puis la neige.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "magasin",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0.5,
+        0
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "file",
+      "a": "rien"
+     },
+     "d": 6
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "metro",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        1,
+        0
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "foule": {
+      "n": 8,
+      "forme": "file",
+      "a": "fatigue",
+      "z": 1
+     },
+     "d": 8
+    },
+    {
+     "mot": 8,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0.5,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "foule": {
+      "n": 8,
+      "forme": "file",
+      "a": "tremble"
+     },
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "Trois jours plus tard, tu arrives enfin tout devant.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        2,
+        3.14
+       ],
+       "va": [
+        0,
+        0
+       ]
+      }
+     ],
+     "nuit": true,
+     "d": 7
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Le premier de la file, c'est un pigeon.",
+   "pause": 0.8,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        1.5,
+        3.1
+       ],
+       "a": "choc"
+      }
+     ],
+     "pigeon": [
+      0.2,
+      0,
+      -1
+     ],
+     "vers": [
+      0,
+      1.2,
+      -1
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [],
+     "pigeon": [
+      0,
+      1.2,
+      0
+     ],
+     "vers": [
+      0,
+      1.1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Il te regarde un instant. Puis il s'envole.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "contre",
+     "qui": [],
+     "pigeon": [
+      0,
+      1.6,
+      0
+     ],
+     "vers": [
+      0,
+      1.9,
+      0
+     ],
+     "d": 5
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "pigeon": [
+      1.2,
+      3.8,
+      -3
+     ],
+     "vers": [
+      0,
+      2.6,
+      -1
+     ],
+     "d": 9
+    }
+   ]
+  },
+  {
+   "texte": "Trois cents personnes te fixent. Le premier, maintenant, c'est toi.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        1,
+        3.14
+       ],
+       "a": "choc"
+      }
+     ],
+     "foule": {
+      "n": 14,
+      "forme": "partout",
+      "a": "severe"
+     },
+     "d": 10,
+     "large": true
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Tu n'oses plus bouger. Si tu pars, tout le monde te suit.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ],
+     "foule": {
+      "n": 7,
+      "forme": "fond",
+      "a": "rien"
+     },
+     "d": 6.5
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        1.57
+       ],
+       "a": "triste"
+      }
+     ],
+     "foule": {
+      "n": 7,
+      "forme": "fond",
+      "a": "rien"
+     },
+     "d": 7
+    }
+   ]
+  },
+  {
+   "texte": "Alors ce soir, trois cents personnes dorment chez toi.",
+   "pause": 1.2,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "foule": {
+      "n": 9,
+      "forme": "fond",
+      "a": "content"
+     },
+     "d": 9
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "chambre",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        1.6,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "dort",
+      "z": 2.2
+     },
+     "d": 7
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "chambre",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        1.6,
+        0
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      1.6
+     ],
+     "nuit": true
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}
