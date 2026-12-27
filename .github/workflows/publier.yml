@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       episode: { description: "Épisode précis (vide = le prochain)", default: "" }
-      publier: { description: "Publier sur TikTok ? (sinon simple test)", type: boolean, default: false }
+      publier: { description: "Publier pour de vrai ? (sinon simple test)", type: boolean, default: false }
 permissions: { contents: write, issues: write }
 concurrency: { group: video, cancel-in-progress: false }
 env: { PYTHONUTF8: '1' }
@@ -61,6 +61,12 @@ jobs:
         if: github.event_name == 'schedule' || inputs.publier
         run: python3 moteur/publier.py "$EP"
         env: { BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}", BUFFER_CHANNEL_ID: "${{ vars.BUFFER_CHANNEL_ID }}" }
+      - name: Partager sur Instagram et YouTube
+        id: partage
+        if: github.event_name == 'schedule' || inputs.publier
+        continue-on-error: true # un souci ici ne bloque jamais TikTok
+        run: python3 moteur/partager.py "$EP"
+        env: { BUFFER_API_KEY: "${{ secrets.BUFFER_API_KEY }}" }
       - name: Noter l'épisode publié
         if: always() && (github.event_name == 'schedule' || inputs.publier)
         run: |
@@ -70,3 +76,6 @@ jobs:
       - name: Prévenir quand le stock est bas
         if: (github.event_name == 'schedule' || inputs.publier) && needs.preparer.outputs.restants == '2'
         run: gh issue create --title "Plus que 2 épisodes en stock" --body "Ajoute de nouveaux fichiers dans episodes/ pour que la publication continue."
+      - name: Prévenir si Instagram ou YouTube a échoué
+        if: steps.partage.outcome == 'failure'
+        run: gh issue create --title "Instagram ou YouTube, envoi raté" --body "Épisode $EP, TikTok n'est pas touché. Détail, $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"

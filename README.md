@@ -13,3 +13,6 @@ Chaque jour, GitHub prend le prochain fichier de `episodes/`, fabrique la vidéo
 L'heure se règle dans `.github/workflows/publier.yml` (`cron`, en heure UTC). `publies.json` garde la liste des vidéos déjà envoyées.
 Chaque dimanche, une tâche Claude en ligne écrit 7 nouvelles histoires sur une branche `claude/...`. Le contrôle « Nouveaux épisodes » les vérifie, crée les voix et les ajoute. En cas de souci, une « issue » te prévient. Pour gérer cette tâche : claude.ai/code/routines.
 Quand il ne reste que 2 épisodes, une « issue » GitHub te prévient.
+
+## Instagram et YouTube
+Relie **un seul** compte Instagram (professionnel) et **une seule** chaîne YouTube dans Buffer : dès la vidéo suivante, elle y part aussi, juste après TikTok. Pour arrêter un réseau, retire-le de Buffer. L'offre gratuite de Buffer accepte 3 comptes.
