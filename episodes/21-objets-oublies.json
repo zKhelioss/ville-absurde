@@ -1,0 +1,500 @@
+{
+ "titre": "Les objets oubliés t'écrivent",
+ "heros": "verte",
+ "figurants": 1,
+ "ambiance": "douce",
+ "legende": "Quel objet t'écrirait « tu me manques » ? 📱",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, les objets que tu oublies t'envoient des messages.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "triste"
+     },
+     "d": 6
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "son": "vibre"
+    }
+   ]
+  },
+  {
+   "texte": "Alors, dans la rue, les gens s'excusent. Longuement.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "triste"
+      },
+      {
+       "q": "paille",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "parler",
+       "bulle": "PARDON…"
+      }
+     ],
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "Ce matin, un numéro inconnu t'écrit : tu me manques.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "fatigue"
+    },
+    {
+     "mot": 6,
+     "plan": "objet",
+     "objet": "telephone",
+     "texte": "Tu me|manques.",
+     "lieu": "entree",
+     "son": "vibre"
+    }
+   ]
+  },
+  {
+   "texte": "Tu rougis. Enfin quelqu'un qui pense à toi.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.5,
+        0
+       ],
+       "a": "sourire"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Puis un deuxième message : je suis dehors.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "telephone",
+     "texte": "Je suis|dehors.",
+     "lieu": "entree",
+     "son": "vibre"
+    }
+   ]
+  },
+  {
+   "texte": "Tu ouvres la porte, le cœur battant. Personne.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        0.6,
+        3.14
+       ],
+       "a": "content"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -1
+     ],
+     "porte": [
+      0,
+      1
+     ],
+     "son": "grince"
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.8,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "porte": [
+      1,
+      1
+     ],
+     "d": 5.5
+    }
+   ]
+  },
+  {
+   "texte": "Troisième message : il fait froid.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "telephone",
+     "texte": "Il fait|froid.",
+     "lieu": "neige",
+     "son": "vibre"
+    }
+   ]
+  },
+  {
+   "texte": "Alors tu marches dans la neige. Une heure. Tu cherches partout.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        2,
+        3.14
+       ],
+       "va": [
+        0,
+        -3
+       ]
+      }
+     ],
+     "d": 8
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "tremble"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Et là, tu le vois. Ton vieux ballon.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "d": 6.5
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "gros",
+     "qui": [],
+     "vers": [
+      0,
+      -0.1,
+      0
+     ],
+     "ballon": [
+      0,
+      0.36,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Tu l'avais oublié ici il y a six hivers.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "avance",
+     "qui": [],
+     "ballon": [
+      0,
+      0.36,
+      0
+     ],
+     "foule": {
+      "n": 3,
+      "forme": "fond",
+      "a": "triste",
+      "z": -3
+     },
+     "d": 7,
+     "vers": [
+      0,
+      0.9,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Tu jures de ne plus jamais l'abandonner. Plus jamais.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.8,
+        0,
+        0.4
+       ],
+       "a": "parler"
+      }
+     ],
+     "d": 6,
+     "vers": [
+      0,
+      1.4,
+      0
+     ],
+     "ballon": [
+      0.4,
+      0.36,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Mais un enfant arrive. Il ramasse le ballon.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.9,
+        0,
+        0.4
+       ],
+       "a": "choc"
+      },
+      {
+       "q": "enfant",
+       "p": [
+        1.6,
+        1,
+        -1.57
+       ],
+       "a": "content",
+       "va": [
+        0.5,
+        0.2
+       ]
+      }
+     ],
+     "d": 7,
+     "vers": [
+      0,
+      1.4,
+      0
+     ],
+     "ballon": [
+      0.4,
+      0.36,
+      0
+     ]
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "vers": [
+      0,
+      1.05,
+      0
+     ],
+     "ballon": [
+      0.7,
+      0.9,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Et ton ballon ne résiste pas du tout.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        -1.2,
+        0,
+        1.57
+       ],
+       "a": "courir",
+       "va": [
+        1.6,
+        0
+       ]
+      }
+     ],
+     "ballon": [
+      0.6,
+      0.36,
+      0.8
+     ],
+     "d": 7,
+     "vers": [
+      0,
+      1.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Ton téléphone vibre : ce n'est pas toi, c'est moi.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "telephone",
+     "texte": "Ce n'est|pas toi.|C'est moi.",
+     "lieu": "neige",
+     "son": "vibre"
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

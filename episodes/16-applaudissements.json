@@ -1,0 +1,527 @@
+{
+ "titre": "À trois heures, la ville applaudit",
+ "heros": "rouge",
+ "figurants": 4,
+ "ambiance": "nuit",
+ "legende": "Et toi, tu ronfles ? 😴 Sois honnête.",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, à trois heures du matin, on entend applaudir.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "rien",
+      "z": -2
+     },
+     "d": 8
+    },
+    {
+     "mot": 8,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "paille",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "applaudir"
+      }
+     ],
+     "foule": {
+      "n": 4,
+      "forme": "fond",
+      "a": "applaudir"
+     },
+     "son": "applaudir"
+    }
+   ]
+  },
+  {
+   "texte": "Toutes les nuits. Très fort. Puis plus rien.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "applaudir"
+      }
+     ],
+     "vers": [
+      0,
+      1.7,
+      0
+     ],
+     "son": "applaudir"
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "passant",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "d": 8,
+     "penche": 0.08
+    }
+   ]
+  },
+  {
+   "texte": "Personne n'en parle. Les voisins ont juste l'air ravis.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "content"
+      },
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "Cette nuit, tu veux savoir. Alors tu restes debout.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.5,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "d": 5.5,
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Deux heures cinquante-neuf. Tu t'endors. Évidemment.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "fatigue",
+     "nuit": true
+    },
+    {
+     "mot": 4,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "dort",
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "À trois heures, un tonnerre d'applaudissements te réveille.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "choc",
+     "nuit": true,
+     "son": "applaudir"
+    }
+   ]
+  },
+  {
+   "texte": "Tu ouvres la porte. Toute la ville est là.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        0.6,
+        3.14
+       ],
+       "a": "tremble"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -1
+     ],
+     "porte": [
+      0,
+      1
+     ],
+     "son": "grince"
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        -4.2,
+        0
+       ],
+       "a": "applaudir"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "applaudir",
+      "z": -2.8
+     },
+     "porte": [
+      1,
+      1
+     ],
+     "d": 7,
+     "vers": [
+      0,
+      1.95,
+      -3.6
+     ],
+     "son": "applaudir"
+    }
+   ]
+  },
+  {
+   "texte": "Le maire a la voix qui tremble. Une mamie crie : encore !",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ]
+    },
+    {
+     "mot": 7,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "crier",
+       "bulle": "ENCORE !"
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "sauter"
+     },
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "Tu demandes ce qu'ils applaudissent.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        1.5,
+        3.14
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "maire",
+       "p": [
+        0.2,
+        -1,
+        0
+       ],
+       "a": "content"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Le maire répond : ton ronflement.",
+   "pause": 0.8,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "content"
+     },
+     "d": 7
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "penche": -0.1
+    }
+   ]
+  },
+  {
+   "texte": "À trois heures pile, tu finis toujours sur une note très haute.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "chanter"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "chanter"
+     },
+     "d": 7
+    },
+    {
+     "mot": 6,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "inconnue",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "chanter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Alors tu retournes au lit. La ville attend.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "rien",
+     "nuit": true
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "foule": {
+      "n": 7,
+      "forme": "fond",
+      "a": "rien"
+     },
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "Tu n'as jamais eu autant le trac.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "tremble",
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Depuis, tu ne dors plus. Et la ville est furieuse.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "triste",
+     "nuit": true
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        -0.75,
+        0,
+        0.2
+       ],
+       "a": "severe"
+      },
+      {
+       "q": "maire",
+       "p": [
+        0.75,
+        0,
+        -0.2
+       ],
+       "a": "severe"
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "crier"
+     },
+     "d": 8.5
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

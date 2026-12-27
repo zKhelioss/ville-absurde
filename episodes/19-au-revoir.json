@@ -1,0 +1,613 @@
+{
+ "titre": "Impossible de partir sans dire au revoir",
+ "heros": "parka",
+ "figurants": 7,
+ "ambiance": "nuit",
+ "legende": "Ton record pour dire au revoir ? 👋",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, on ne part pas sans dire au revoir à tout le monde.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "saluer"
+     },
+     "d": 7,
+     "nuit": true
+    },
+    {
+     "mot": 8,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "haut",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "foule": {
+      "n": 8,
+      "forme": "cercle",
+      "a": "saluer"
+     },
+     "d": 7,
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Un par un. Sans exception.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 7,
+      "forme": "fond",
+      "a": "content"
+     },
+     "d": 6.5,
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Ce soir, tu es à une petite fête. Quarante invités.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "foule": {
+      "n": 7,
+      "forme": "fond",
+      "a": "danser"
+     },
+     "d": 6.5,
+     "nuit": true
+    },
+    {
+     "mot": 7,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "inconnue",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "danser"
+      }
+     ],
+     "foule": {
+      "n": 9,
+      "forme": "fond",
+      "a": "danser"
+     },
+     "d": 8,
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "À vingt heures, tu annonces : bon, j'y vais.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler",
+       "bulle": "BON, J'Y VAIS."
+      }
+     ],
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Une mamie se rappelle une histoire. Très longue.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "rien"
+      }
+     ],
+     "d": 6.5,
+     "nuit": true
+    },
+    {
+     "mot": 6,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Le contrôleur te montre toute sa collection de casquettes.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "controleur",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "nuit": true
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "controleur",
+       "p": [
+        -0.7,
+        0,
+        0.3
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "hero",
+       "p": [
+        0.7,
+        0,
+        -0.3
+       ],
+       "a": "triste"
+      }
+     ],
+     "d": 7,
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "À minuit, il te reste trois personnes. Tu y crois.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        -1,
+        -1,
+        0.2
+       ],
+       "a": "saluer"
+      },
+      {
+       "q": "bonnet",
+       "p": [
+        0,
+        -1.4,
+        0
+       ],
+       "a": "saluer"
+      },
+      {
+       "q": "paille",
+       "p": [
+        1,
+        -1,
+        -0.2
+       ],
+       "a": "saluer"
+      }
+     ],
+     "d": 8,
+     "son": "cloche",
+     "nuit": true
+    },
+    {
+     "mot": 8,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sourire"
+      }
+     ],
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Tu atteins enfin la porte. La main sur la poignée.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.6,
+        -1.2,
+        3.14
+       ],
+       "a": "rien"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -2
+     ],
+     "porte": [
+      0,
+      0.3
+     ],
+     "son": "grince",
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Et là, ton hôte crie : au fait !",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "crier",
+       "bulle": "AU FAIT !"
+      }
+     ],
+     "penche": 0.12,
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Tout le monde se rassoit. Retour à zéro.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "foule": {
+      "n": 8,
+      "forme": "cercle",
+      "a": "rire"
+     },
+     "d": 8,
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Alors tu tentes l'impensable : partir en douce.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "penche": -0.1,
+     "nuit": true
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "pieds",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -1,
+        0,
+        1.57
+       ],
+       "a": "rien",
+       "va": [
+        0.4,
+        0
+       ]
+      }
+     ],
+     "d": 8,
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Sur la pointe des pieds. Ça marche !",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -1.2,
+        0,
+        1.57
+       ],
+       "a": "content",
+       "va": [
+        1.2,
+        0
+       ]
+      }
+     ],
+     "d": 7
+    }
+   ]
+  },
+  {
+   "texte": "Le lendemain matin, on frappe chez toi.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "fatigue"
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "face",
+     "qui": [],
+     "d": 6,
+     "vers": [
+      0,
+      2.2,
+      -2
+     ],
+     "secousse": true,
+     "son": "toc"
+    }
+   ]
+  },
+  {
+   "texte": "Quarante personnes. Elles viennent te dire au revoir.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        -4,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "foule": {
+      "n": 9,
+      "forme": "fond",
+      "a": "saluer",
+      "z": -2.8
+     },
+     "porte": [
+      0,
+      1
+     ],
+     "d": 7,
+     "vers": [
+      0,
+      1.95,
+      -3.6
+     ],
+     "son": "grince"
+    }
+   ]
+  },
+  {
+   "texte": "La première commence par : au fait…",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        -3.7,
+        0
+       ],
+       "a": "parler",
+       "bulle": "AU FAIT…"
+      }
+     ],
+     "porte": [
+      1,
+      1
+     ],
+     "vers": [
+      0,
+      1.7,
+      -3.7
+     ]
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.5,
+        0
+       ],
+       "a": "choc"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}
