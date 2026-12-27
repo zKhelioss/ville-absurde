@@ -1,0 +1,428 @@
+{
+ "titre": "Ici, on emprunte du sommeil",
+ "heros": "jaune",
+ "figurants": 6,
+ "ambiance": "nuit",
+ "legende": "Tu en es à combien de minutes empruntées ? ⏰",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, on peut emprunter cinq minutes de sommeil.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "fatigue",
+     "nuit": true
+    },
+    {
+     "mot": 5,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "dort"
+    }
+   ]
+  },
+  {
+   "texte": "Tu appuies sur ton téléphone. Tu rendras ça plus tard.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "telephone",
+     "texte": "5 minutes ?|OUI|Payer après",
+     "lieu": "chambre"
+    }
+   ]
+  },
+  {
+   "texte": "Toi, tu adores. Tu empruntes tous les matins.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "sourire"
+    },
+    {
+     "mot": 3,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "dort",
+     "bulle": "ENCORE 5."
+    }
+   ]
+  },
+  {
+   "texte": "Cinq minutes. Puis une heure. Puis un dimanche entier.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "dort",
+     "son": "cloche"
+    },
+    {
+     "mot": 2,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "dort",
+     "bulle": "ZZZ…",
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Une mamie t'avait pourtant dit : méfie-toi, ça s'accumule.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe",
+       "bulle": "MÉFIE-TOI."
+      }
+     ],
+     "vers": [
+      0,
+      1.7,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Tu n'écoutes pas. Tu dors déjà.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "dort"
+      }
+     ],
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "Trois ans plus tard, un matin, on frappe chez toi.",
+   "pause": 0.7,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.5,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "son": "toc",
+     "secousse": true
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        0.6,
+        3.14
+       ],
+       "a": "tremble"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -1
+     ],
+     "son": "toc"
+    }
+   ]
+  },
+  {
+   "texte": "C'est le contrôleur du sommeil. Il tient ta facture.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "controleur",
+       "p": [
+        0,
+        -3.6,
+        0
+       ],
+       "a": "severe"
+      },
+      {
+       "q": "hero",
+       "p": [
+        -1.1,
+        -0.9,
+        2.5
+       ],
+       "a": "choc"
+      }
+     ],
+     "porte": [
+      0,
+      1
+     ],
+     "d": 5.4,
+     "vers": [
+      0,
+      1.95,
+      -1.6
+     ],
+     "son": "grince"
+    },
+    {
+     "mot": 5,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "FACTURE|Sommeil emprunté :|six mois.",
+     "lieu": "entree",
+     "nuit": true
+    }
+   ]
+  },
+  {
+   "texte": "Six mois. À rembourser immédiatement.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "controleur",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler"
+      }
+     ],
+     "penche": 0.1
+    }
+   ]
+  },
+  {
+   "texte": "Tu proposes de payer en plusieurs fois.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "controleur",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "severe"
+      }
+     ],
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "Refusé. Tu rembourses en journées. Et c'est lui qui choisit laquelle.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "controleur",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "controleur",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "Il choisit un lundi.",
+   "pause": 0.8,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "entree",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ],
+     "son": "alarme",
+     "penche": -0.1
+    }
+   ]
+  },
+  {
+   "texte": "Voilà pourquoi, chez toi, c'est lundi depuis six mois.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "triste"
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "metro",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "fatigue"
+      }
+     ],
+     "foule": {
+      "n": 6,
+      "forme": "bancs",
+      "a": "fatigue"
+     },
+     "d": 7
+    }
+   ]
+  },
+  {
+   "texte": "Et ce matin, tu as quand même redemandé cinq minutes.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "fatigue"
+    },
+    {
+     "mot": 5,
+     "plan": "objet",
+     "objet": "telephone",
+     "texte": "5 minutes ?|OUI|Encore OUI",
+     "lieu": "chambre"
+    },
+    {
+     "mot": "fin",
+     "plan": "lit",
+     "lieu": "chambre",
+     "a": "dort",
+     "bulle": "ZZZ…"
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

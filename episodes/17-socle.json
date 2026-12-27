@@ -1,0 +1,624 @@
+{
+ "titre": "La statue réservée à « MOI »",
+ "heros": "corail",
+ "figurants": 2,
+ "ambiance": "fanfare",
+ "legende": "Ce socle est pour toi ? 🗿 Prouve-le en commentaire.",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, il y a un socle sans statue.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "avance",
+     "qui": [],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "rien",
+      "z": -1
+     },
+     "d": 10,
+     "vers": [
+      0,
+      0.7,
+      0
+     ],
+     "socle": true
+    },
+    {
+     "mot": 6,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "orbite",
+     "qui": [],
+     "foule": {
+      "n": 4,
+      "forme": "fond",
+      "a": "rien",
+      "z": -1.5
+     },
+     "d": 6,
+     "vers": [
+      0,
+      0.7,
+      0
+     ],
+     "socle": true
+    }
+   ]
+  },
+  {
+   "texte": "Dessus, un seul mot est écrit : moi.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "face",
+     "qui": [],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "rien",
+      "z": -1.5
+     },
+     "d": 4.5,
+     "vers": [
+      0,
+      0.7,
+      0
+     ],
+     "socle": true
+    }
+   ]
+  },
+  {
+   "texte": "Alors chacun est sûr que c'est pour sa pomme.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "content"
+     },
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Le maire grimpe le premier. Moi, c'est moi, dit-il.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0,
+        1.18
+       ],
+       "a": "saluer"
+      }
+     ],
+     "d": 9.5,
+     "vers": [
+      0,
+      2.8,
+      0
+     ],
+     "socle": true
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0,
+        1.18
+       ],
+       "a": "parler",
+       "bulle": "C'EST MOI !"
+      }
+     ],
+     "d": 8,
+     "vers": [
+      0,
+      2.8,
+      0
+     ],
+     "socle": true
+    }
+   ]
+  },
+  {
+   "texte": "Une mamie le pousse : moi, c'est moi, et j'étais là avant.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0,
+        1.18
+       ],
+       "a": "crier"
+      },
+      {
+       "q": "maire",
+       "p": [
+        1.6,
+        0.6,
+        -0.5
+       ],
+       "a": "choc"
+      }
+     ],
+     "d": 9,
+     "vers": [
+      0,
+      2.4,
+      0
+     ],
+     "socle": true
+    },
+    {
+     "mot": 7,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0,
+      1.7,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "La prof exige un examen. Le sauveteur propose une course.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "classe",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "prof",
+       "p": [
+        0,
+        -2.4,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "vers": [
+      0,
+      1.95,
+      -2.4
+     ],
+     "tableau": "EXAMEN|DU MOI"
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "plage",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "sauveteur",
+       "p": [
+        -1.5,
+        0,
+        1.57
+       ],
+       "a": "courir",
+       "va": [
+        0.6,
+        0
+       ],
+       "vite": true
+      }
+     ],
+     "d": 7
+    }
+   ]
+  },
+  {
+   "texte": "Toi, tu n'as rien demandé. Mais tu montes quand même.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0,
+        1.18
+       ],
+       "a": "content"
+      }
+     ],
+     "d": 9,
+     "vers": [
+      0,
+      2.6,
+      0
+     ],
+     "socle": true
+    }
+   ]
+  },
+  {
+   "texte": "Tu prends la pose. Juste une minute. Pour voir.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0,
+        1.18
+       ],
+       "a": "saluer"
+      }
+     ],
+     "d": 8.5,
+     "vers": [
+      0,
+      3,
+      0
+     ],
+     "socle": true
+    }
+   ]
+  },
+  {
+   "texte": "La ville entière hurle : descends !",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0,
+        1.18
+       ],
+       "a": "choc"
+      }
+     ],
+     "foule": {
+      "n": 8,
+      "forme": "cercle",
+      "a": "crier"
+     },
+     "d": 9,
+     "vers": [
+      0,
+      2,
+      0
+     ],
+     "son": "sifflet",
+     "socle": true
+    }
+   ]
+  },
+  {
+   "texte": "La dispute dure trois jours. Personne ne cède.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "crier"
+      },
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "crier"
+      }
+     ],
+     "d": 6.5
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "nuit",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "fatigue"
+     },
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Puis un enfant arrive. Il dit : pardon, c'est à moi.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        -1.4,
+        1.5,
+        1.2
+       ],
+       "a": "rien",
+       "va": [
+        0,
+        0.6
+       ]
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "severe"
+     },
+     "d": 6,
+     "vers": [
+      0,
+      1.4,
+      0
+     ]
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler",
+       "bulle": "C'EST À MOI."
+      }
+     ],
+     "vers": [
+      0,
+      1.05,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Tout le monde rit. Alors il sort un papier officiel.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "haut",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "foule": {
+      "n": 7,
+      "forme": "cercle",
+      "a": "rire"
+     },
+     "d": 7
+    },
+    {
+     "mot": 4,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "ACTE DE NAISSANCE|Prénom : Moi|Nom : Dupont",
+     "lieu": "ville"
+    }
+   ]
+  },
+  {
+   "texte": "Il s'appelle vraiment Moi.",
+   "pause": 0.8,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        0,
+        0,
+        0,
+        1.18
+       ],
+       "a": "content"
+      }
+     ],
+     "foule": {
+      "n": 5,
+      "forme": "fond",
+      "a": "choc"
+     },
+     "d": 7.5,
+     "vers": [
+      0,
+      2,
+      0
+     ],
+     "son": "cloche",
+     "socle": true
+    }
+   ]
+  },
+  {
+   "texte": "Ses parents étaient très pressés.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "cravate",
+       "p": [
+        -0.75,
+        0,
+        0.2
+       ],
+       "a": "courir"
+      },
+      {
+       "q": "inconnue",
+       "p": [
+        0.75,
+        0,
+        -0.2
+       ],
+       "a": "courir"
+      }
+     ],
+     "d": 8
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "enfant",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "vers": [
+      0,
+      1.05,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}

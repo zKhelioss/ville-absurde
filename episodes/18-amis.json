@@ -1,0 +1,575 @@
+{
+ "titre": "La mairie prête des amis",
+ "heros": "violet",
+ "figurants": 5,
+ "ambiance": "douce",
+ "legende": "Qui tu ne rendrais jamais ? 🤝 Identifie-le en commentaire.",
+ "lignes": [
+  {
+   "texte": "Dans cette ville, la mairie prête des amis. Comme des livres.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        -1,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "d": 10
+    },
+    {
+     "mot": 8,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "travelling",
+     "qui": [],
+     "foule": {
+      "n": 6,
+      "forme": "fond",
+      "a": "content",
+      "z": 0.6
+     },
+     "d": 6.5
+    }
+   ]
+  },
+  {
+   "texte": "Deux semaines. Pas un jour de plus.",
+   "pause": 0.35,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "RÈGLEMENT|Prêt : 14 jours.|Ne pas corner.",
+     "lieu": "mairie"
+    }
+   ]
+  },
+  {
+   "texte": "Toi, tu viens d'arriver. Tu remplis le formulaire.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        1.5,
+        3.14
+       ],
+       "a": "rien"
+      },
+      {
+       "q": "maire",
+       "p": [
+        0.2,
+        -1,
+        0
+       ],
+       "a": "parler"
+      }
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "On te confie un modèle timide. Légèrement d'occasion.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "triste"
+      }
+     ],
+     "d": 5.5,
+     "vers": [
+      0,
+      1.8,
+      0
+     ]
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rien"
+      }
+     ],
+     "penche": 0.08
+    }
+   ]
+  },
+  {
+   "texte": "Le premier jour, vous ne dites rien.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "face",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.75,
+        0,
+        0.15
+       ],
+       "a": "rien"
+      },
+      {
+       "q": "timide",
+       "p": [
+        0.75,
+        0,
+        -0.15
+       ],
+       "a": "rien"
+      }
+     ],
+     "d": 7.5
+    }
+   ]
+  },
+  {
+   "texte": "Le troisième, il rit à ta blague. La pire.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "profil",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        -0.8,
+        0.3
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "timide",
+       "p": [
+        0,
+        0.8,
+        2.8
+       ],
+       "a": "rien"
+      }
+     ],
+     "d": 6.5
+    },
+    {
+     "mot": 3,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "rire"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Le septième, il neige. Vous dansez quand même.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "orbite",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.75,
+        0,
+        0.15
+       ],
+       "a": "danser"
+      },
+      {
+       "q": "timide",
+       "p": [
+        0.75,
+        0,
+        -0.15
+       ],
+       "a": "danser"
+      }
+     ],
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "Le dixième, il finit tes phrases.",
+   "pause": 0.4,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "neige",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.75,
+        0,
+        0.15
+       ],
+       "a": "parler"
+      },
+      {
+       "q": "timide",
+       "p": [
+        0.75,
+        0,
+        -0.15
+       ],
+       "a": "parler",
+       "bulle": "…SANDWICHS !"
+      }
+     ],
+     "d": 7.5
+    }
+   ]
+  },
+  {
+   "texte": "Le quinzième jour, il faut le rendre.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "plongee",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.7,
+        0,
+        0.2
+       ],
+       "a": "triste"
+      },
+      {
+       "q": "timide",
+       "p": [
+        0.7,
+        0,
+        -0.2
+       ],
+       "a": "triste"
+      }
+     ],
+     "d": 7,
+     "son": "cloche"
+    }
+   ]
+  },
+  {
+   "texte": "Tu jures l'avoir perdu. Il est juste derrière toi.",
+   "pause": 0.6,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "parler",
+       "bulle": "PERDU !"
+      }
+     ]
+    },
+    {
+     "mot": 4,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "recul",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0.2,
+        0
+       ],
+       "a": "sourire"
+      },
+      {
+       "q": "timide",
+       "p": [
+        0.5,
+        -0.9,
+        0
+       ],
+       "a": "saluer"
+      }
+     ],
+     "d": 8
+    }
+   ]
+  },
+  {
+   "texte": "Le maire refuse : il y a une liste d'attente.",
+   "pause": 0.3,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "contre",
+     "qui": [
+      {
+       "q": "maire",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Une mamie l'a réservé depuis le printemps.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "travelling",
+     "qui": [
+      {
+       "q": "mamie",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "content"
+      }
+     ],
+     "foule": {
+      "n": 4,
+      "forme": "fond",
+      "a": "rien"
+     },
+     "d": 6
+    }
+   ]
+  },
+  {
+   "texte": "Alors ton ami remplit un formulaire. Très vite.",
+   "pause": 0.5,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "epaule",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        -0.7,
+        1.5,
+        3.14
+       ],
+       "a": "courir"
+      },
+      {
+       "q": "maire",
+       "p": [
+        0.2,
+        -1,
+        0
+       ],
+       "a": "choc"
+      }
+     ]
+    },
+    {
+     "mot": 6,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "severe"
+      }
+     ],
+     "penche": -0.1
+    }
+   ]
+  },
+  {
+   "texte": "Il vient de t'emprunter, toi. Pour deux semaines.",
+   "pause": 0.8,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "objet",
+     "objet": "lettre",
+     "texte": "FICHE DE PRÊT|Article : toi.|Durée : 14 jours.",
+     "lieu": "mairie"
+    },
+    {
+     "mot": 5,
+     "plan": "scene",
+     "lieu": "mairie",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "choc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "texte": "Et il compte bien te rendre en retard.",
+   "pause": 1.0,
+   "plans": [
+    {
+     "mot": 0,
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "avance",
+     "qui": [
+      {
+       "q": "hero",
+       "p": [
+        -0.75,
+        0,
+        0.15
+       ],
+       "a": "content"
+      },
+      {
+       "q": "timide",
+       "p": [
+        0.75,
+        0,
+        -0.15
+       ],
+       "a": "sourire"
+      }
+     ],
+     "d": 8
+    },
+    {
+     "mot": "fin",
+     "plan": "scene",
+     "lieu": "ville",
+     "cam": "gros",
+     "qui": [
+      {
+       "q": "timide",
+       "p": [
+        0,
+        0,
+        0
+       ],
+       "a": "sourire"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "panneau": {},
+ "hashtags": "#histoire #animation #3d #absurde #danscetteville"
+}
